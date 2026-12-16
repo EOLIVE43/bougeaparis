@@ -107,11 +107,18 @@ try {
     log_info('[5/6] Generation Claude (peut prendre 30-60s)...');
     $startTime = microtime(true);
     $client = new ClaudeClient($anthropicKey);
-    $result = $client->generate($systemPrompt, $userMessage, 3000, 0.7);
+    // 16000 : le nouveau modele reflechit avant d'ecrire ; a 3000 tokens il ne restait plus rien pour le texte.
+    $result = $client->generate($systemPrompt, $userMessage, 16000, 0.7);
     $duration = round(microtime(true) - $startTime, 1);
 
     if ($result === null) {
         log_error('Claude a echoue : ' . $client->getLastError());
+        exit(1);
+    }
+
+    // Garde-fou : ne jamais publier un article vide.
+    if (mb_strlen(trim($result['text'])) < 500) {
+        log_error('Article vide ou trop court (' . mb_strlen(trim($result['text'])) . ' car., stop_reason=' . $result['stop_reason'] . '). Publication annulee.');
         exit(1);
     }
 
