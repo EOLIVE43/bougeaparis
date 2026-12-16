@@ -1,27 +1,27 @@
 {
-    "generated_at": "2026-12-16T17:15:25+00:00",
+    "generated_at": "2026-12-16T17:21:40+00:00",
     "date": "2026-12-16",
     "article_slug": "2026-12-16-bulletin-chiffres",
     "article_url": "/info-trafic/2026-12-16-bulletin-chiffres/",
-    "total_disruptions": 67,
+    "total_disruptions": 66,
     "stats_total": {
-        "bloquante": 3,
+        "bloquante": 2,
         "perturbee": 59,
         "information": 5,
-        "total": 67
+        "total": 66
     },
     "stats_by_mode": {
         "metro": {
-            "bloquante": 3,
-            "perturbee": 8,
+            "bloquante": 2,
+            "perturbee": 9,
             "information": 0,
             "total": 11
         },
         "rer": {
             "bloquante": 0,
-            "perturbee": 24,
+            "perturbee": 23,
             "information": 0,
-            "total": 24
+            "total": 23
         },
         "tramway": {
             "bloquante": 0,
@@ -43,34 +43,6 @@
         }
     },
     "lines": {
-        "metro-ligne-13": {
-            "line": {
-                "mode": "Metro",
-                "shortName": "13",
-                "label": "Métro 13",
-                "slug": "metro/ligne-13"
-            },
-            "disruptions": [
-                {
-                    "id": "c11d232c-c04c-4c75-ad55-d786604afdac",
-                    "severity": "BLOQUANTE",
-                    "cause": "PERTURBATION",
-                    "title": "Métro 13 : Dégagement de fumée - Trafic interrompu",
-                    "message": "Trafic interrompu entre Montparnasse-B. et St-Lazare et perturbé sur le reste de la ligne en raison d'un dégagement de fumée à Clemenceau.\nReprise estimée : 18:30.\nVeuillez emprunter des itinéraires alternatifs et vous rapprocher des agents RATP.",
-                    "shortMessage": "Trafic interrompu",
-                    "lastUpdate": "20261216T180611"
-                },
-                {
-                    "id": "246da7d1-df26-46c6-91b8-c2b349abc99d",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "Métro 13 : Panne de portes de quai - Trafic perturbé",
-                    "message": "Le trafic est perturbé entre La Fourche et Châtillon - Montrouge en raison d'une panne de portes de quai à Duroc .",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261216T171211"
-                }
-            ]
-        },
         "metro-ligne-8": {
             "line": {
                 "mode": "Metro",
@@ -106,6 +78,72 @@
                     "message": "Jusqu'au 19 décembre inclus, l'arrêt n'est pas desservi à Saint-Michel en raison de travaux de rénovation",
                     "shortMessage": "Arrêt non desservi",
                     "lastUpdate": "20261011T180411"
+                }
+            ]
+        },
+        "metro-ligne-13": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "13",
+                "label": "Métro 13",
+                "slug": "metro/ligne-13"
+            },
+            "disruptions": [
+                {
+                    "id": "ad0da186-562d-49aa-9cf3-124fc88c8a90",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 13 : Dégagement de fumée - Reprise progressive / trafic reste très perturbé",
+                    "message": "Le trafic reprend mais reste très perturbé sur toute la ligne en répercussion d'un dégagement de fumée à Champs-Élysées – Clemenceau .",
+                    "shortMessage": "Reprise progressive / trafic reste très perturbé",
+                    "lastUpdate": "20261216T181619"
+                },
+                {
+                    "id": "246da7d1-df26-46c6-91b8-c2b349abc99d",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 13 : Panne de portes de quai - Trafic perturbé",
+                    "message": "Le trafic est perturbé entre La Fourche et Châtillon - Montrouge en raison d'une panne de portes de quai à Duroc .",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261216T171211"
+                }
+            ]
+        },
+        "metro-ligne-7": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "7",
+                "label": "Métro 7",
+                "slug": "metro/ligne-7"
+            },
+            "disruptions": [
+                {
+                    "id": "b8896ce7-38ca-428b-ac26-4e0023860854",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 7 : Personnes sur les voies - Trafic perturbé",
+                    "message": "Le trafic est perturbé sur toute la ligne en raison de personnes sur les voies à Porte de la Villette .",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261216T180010"
+                }
+            ]
+        },
+        "metro-ligne-5": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "5",
+                "label": "Métro 5",
+                "slug": "metro/ligne-5"
+            },
+            "disruptions": [
+                {
+                    "id": "b8174039-0970-45c7-b7fa-c9befeb54ee6",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 5 : Incident (intervention conducteur) - Train stationne",
+                    "message": "Un train stationne à Porte de Pantin vers Place d'Italie en raison d'un incident nécessitant l’intervention du conducteur .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20261216T180209"
                 }
             ]
         },
@@ -146,70 +184,13 @@
             },
             "disruptions": [
                 {
-                    "id": "6188f1ed-7ebf-408e-a4d0-e053bbdac2b0",
+                    "id": "56166603-11d3-42f6-bfdb-db95380f17a0",
                     "severity": "PERTURBEE",
                     "cause": "PERTURBATION",
                     "title": "Métro 12 : Incident (intervention conducteur) - Train stationne",
                     "message": "Un train stationne à Solférino vers Mairie d'Aubervilliers en raison d'un incident nécessitant l’intervention du conducteur .",
                     "shortMessage": "Train stationne",
-                    "lastUpdate": "20261216T181211"
-                }
-            ]
-        },
-        "metro-ligne-5": {
-            "line": {
-                "mode": "Metro",
-                "shortName": "5",
-                "label": "Métro 5",
-                "slug": "metro/ligne-5"
-            },
-            "disruptions": [
-                {
-                    "id": "b8174039-0970-45c7-b7fa-c9befeb54ee6",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "Métro 5 : Incident (intervention conducteur) - Train stationne",
-                    "message": "Un train stationne à Porte de Pantin vers Place d'Italie en raison d'un incident nécessitant l’intervention du conducteur .",
-                    "shortMessage": "Train stationne",
-                    "lastUpdate": "20261216T180209"
-                }
-            ]
-        },
-        "metro-ligne-3bis": {
-            "line": {
-                "mode": "Metro",
-                "shortName": "3B",
-                "label": "Métro 3B",
-                "slug": "metro/ligne-3bis"
-            },
-            "disruptions": [
-                {
-                    "id": "1305c107-df48-4a34-848e-7f30856e1d82",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "Métro 3B : Incident d'exploitation - Trafic perturbé",
-                    "message": "Le trafic est perturbé sur toute la ligne en raison d'un incident d'exploitation .",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261216T162809"
-                }
-            ]
-        },
-        "metro-ligne-7": {
-            "line": {
-                "mode": "Metro",
-                "shortName": "7",
-                "label": "Métro 7",
-                "slug": "metro/ligne-7"
-            },
-            "disruptions": [
-                {
-                    "id": "b8896ce7-38ca-428b-ac26-4e0023860854",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "Métro 7 : Personnes sur les voies - Trafic perturbé",
-                    "message": "Le trafic est perturbé sur toute la ligne en raison de personnes sur les voies à Porte de la Villette .",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261216T180010"
+                    "lastUpdate": "20261216T181611"
                 }
             ]
         },
@@ -232,168 +213,22 @@
                 }
             ]
         },
-        "rer-ligne-a": {
+        "metro-ligne-3bis": {
             "line": {
-                "mode": "RapidTransit",
-                "shortName": "A",
-                "label": "RER A",
-                "slug": "rer/ligne-a"
+                "mode": "Metro",
+                "shortName": "3B",
+                "label": "Métro 3B",
+                "slug": "metro/ligne-3bis"
             },
             "disruptions": [
                 {
-                    "id": "3e82d823-bb0f-4176-9bfc-58f797593e13",
+                    "id": "1305c107-df48-4a34-848e-7f30856e1d82",
                     "severity": "PERTURBEE",
                     "cause": "PERTURBATION",
-                    "title": "RER A : Marne-la-Vallée C -> St-Germain-en-L. trafic perturbé",
-                    "message": "Le trafic est perturbé de Marne-la-Vallée Chessy vers Saint-Germain-en-Laye.\n\nPour plus d'informations sur cette perturbation, consultez le fil X du RER A.\n\nMotif : panne d'un train à Noisy Champs.",
-                    "shortMessage": "Trafic fortement perturbé",
-                    "lastUpdate": "20261216T180716"
-                },
-                {
-                    "id": "40aab7fb-7434-4c8b-a2b4-d87e57890767",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "RER A : Mouvement social local 16/17 décembre",
-                    "message": "RER A - Trafic perturbé entre Nanterre–Préfecture et Cergy–Le Haut/Poissy le 16 et 17 décembre.\n\nPrévoir 3 trains sur 4 toute la journée. Trafic normal sur le reste de la ligne.\n\nLe trafic restera perturbé le vendredi 18 décembre.\n\nPour préparer vos trajets, retrouvez chaque jour à 17h les horaires des trains qui devraient circuler le lendemain sur l’application Ile-de-France Mobilités, sur le site Transilien.com ou sur le site malignea.fr.\n\nNous vous recommandons de vérifier l’état du trafic et les horaires avant de vous rendre en gare, selon les aléas rencontrés en temps réel, d’autres suppressions pourraient intervenir.\n\nMotif : Mouvement social local",
-                    "shortMessage": "Trafic fortement perturbé",
-                    "lastUpdate": "20261216T174412"
-                }
-            ]
-        },
-        "rer-ligne-c": {
-            "line": {
-                "mode": "RapidTransit",
-                "shortName": "C",
-                "label": "RER C",
-                "slug": "rer/ligne-c"
-            },
-            "disruptions": [
-                {
-                    "id": "74f2c49c-0af6-4ba5-89bf-da7ec1f2a816",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "RER C: entre Pont de Rungis et Paris Austerlitz du 01/12 au 18/12",
-                    "message": "Période : les soirées.\n\nDates : du mardi 1er au vendredi 18 décembre (sauf samedi, dimanche).\n\nLe trafic est interrompu entre Pont de Rungis et Paris Austerlitz:\n\n- Dernier départ de Paris Austerlitz à 22h27\n- Dernier départ de Pont de Rungis à 22h08\n\nReport : Lignes de métro 7 ou 14, Tramways T3a , T7, T9, bus de ville 180, 182, 183, 323, 325, 482, 483 ou TVM\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261027T110044"
-                },
-                {
-                    "id": "dace2f12-3dc8-405a-adad-a62d42b6a765",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "Adaptation de l’offre de transport",
-                    "message": "RER C : adaptation de l’offre de transport.\n\nPendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires.",
+                    "title": "Métro 3B : Incident d'exploitation - Trafic perturbé",
+                    "message": "Le trafic est perturbé sur toute la ligne en raison d'un incident d'exploitation .",
                     "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261212T063907"
-                },
-                {
-                    "id": "11c030a9-25aa-4a71-be76-ab61c0bfbbba",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "RER C: entre St-Martin d'Étam. et Paris Auster. 01/12 au18/12",
-                    "message": "Période : les soirées.\n\nDates : du mardi 1er au vendredi 18 décembre (sauf samedi, dimanche).\n\nLe trafic est interrompu entre Saint-Martin d'Étampes et Paris Austerlitz:\n\n- Dernier départ de Saint-Martin d'Étampes à 21h41\n- Dernier départ de Paris Austerlitz à 22h31 jusqu'au 11/12/26. A partir du 14/12/26 à 23h01\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261210T121623"
-                },
-                {
-                    "id": "e60b4f4f-b051-4150-9635-5784d0d699db",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "RER C:entre Javel - Versail.Château/St-Quentin du 07/12 au 18/12",
-                    "message": "Période : les soirées.\n\nDates : du lundi 7 au vendredi 18 décembre (sauf samedi, dimanche).\n\nLe trafic est interrompu entre Javel et Versailles Château/ St-Quentin en Yvelines:\n\n- Dernier départ de Javel pour St-Quentin à 23h02\n- Dernier départ de Javel pour Versailles Château à 23h11\n- Dernier départ de St-Quentin à 22h40\n- Dernier départ de Versailles Château à 22h25\n\nDurant la soirée, certains trains sont terminus/origine Chaville Vélizy ou Versailles Chantiers.\n\nReport : bus de ville 169, 171\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261112T145156"
-                },
-                {
-                    "id": "b807ddb6-48bf-4525-95d2-e8d8a51b7e0a",
-                    "severity": "PERTURBEE",
-                    "cause": "INFORMATION",
-                    "title": "Métro 4 :  Fermeture  de la station Saint-Michel",
-                    "message": "Métro 4 : Fermeture de la station Saint-Michel jusqu'au samedi 19 décembre\n\nMotif : Travaux de modernisation de la gare",
-                    "shortMessage": "",
-                    "lastUpdate": "20261210T172009"
-                },
-                {
-                    "id": "69e71a0f-7e50-4e60-82ff-12c760e619e7",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "RER C : entre Dourdan et Paris Austerlitz du 01/12 au 18/12",
-                    "message": "Période : les soirées.\n\nDates : du mardi 1er au vendredi 18 décembre (sauf samedi, dimanche).\n\nLe trafic est interrompu entre Dourdan et Paris Austerlitz:\n\n- Dernier départ de Dourdan 21h07\n- Dernier départ de Paris Austerlitz à 21h17\n\nA partir de 21h45, les trains au départ de Paris Austerlitz sont terminus Brétigny.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261027T102849"
-                },
-                {
-                    "id": "6f5a31a4-60f9-4b48-9d59-475b136fd264",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "RER C : entre Avenue Henri Martin et Pontoise du 01/12 au 18/12",
-                    "message": "Période : les soirées.\n\nDates : du mardi 1er au vendredi 18 décembre (sauf samedi, dimanche).\n\nLe trafic est interrompu entre Avenue Henri Martin et Montigny - Beauchamp / Pontoise :\n- Dernier départ d'Avenue Henri Martin pour Pontoise à 21h41\n- Dernier départ d'Avenue Henri Martin pour Montigny B. à 22h55\n- Dernier départ de Pontoise à 21h58\n- Dernier départ de Montigny Beauchamp à 22h25\n\nReport : ligne H , métros, tramway ou bus de ville 138 entre St-Ouen et Ermont Eaubonne.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261027T140843"
-                },
-                {
-                    "id": "e451b82a-90e6-4a54-921f-30414f942fea",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "RERC: entre Juvisy- Paris Austerlitz via Choisy du 01/12 au 18/12",
-                    "message": "Période : les soirées.\n\nDates : du mardi 1er au vendredi 18 décembre (sauf samedi, dimanche)\n\nLe trafic est interrompu entre Juvisy et Paris Austerlitz:\n\n- Dernier départ de Juvisy à 22h29\n- Dernier départ de Paris Austerlitz à 22h36\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261027T105543"
-                }
-            ]
-        },
-        "rer-ligne-b": {
-            "line": {
-                "mode": "RapidTransit",
-                "shortName": "B",
-                "label": "RER B",
-                "slug": "rer/ligne-b"
-            },
-            "disruptions": [
-                {
-                    "id": "b3c6f24f-de37-4e47-9112-4dca0abe4b8a",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "RER B : trafic perturbé sur toute la ligne",
-                    "message": "Le trafic est perturbé sur l'ensemble de la ligne.\n\nPour plus d'informations sur cette perturbation, consultez le fil X du RER B.\n\nMotif : panne de signalisation en gare de Châtelet Les Halles.",
-                    "shortMessage": "Trafic fortement perturbé",
-                    "lastUpdate": "20261216T165918"
-                },
-                {
-                    "id": "fe668353-1b21-4d5e-961a-83d256bf8f33",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "RER B : Aéroport CDG2/Mitry <-> Châtelet Les H.",
-                    "message": "Période : en semaine à partir de 22h45 (sauf jour férié).\n\nDates : toute l'année sauf les 25 septembre, 2 et 5 octobre et 11 et 13 novembre\n\nLe trafic est interrompu entre Châtelet les Halles et Aéroport Charles de Gaulle/Mitry-Claye\n\nUn dispositif de bus de remplacement sera mis en place au départ du Gare du Nord.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferroviaire",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261020T135500"
-                },
-                {
-                    "id": "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "RER B : Châtelet <-> Aéroport CDG2 - Mitry - Claye 01/06-31/12",
-                    "message": "Période : en semaine à partir de 22h45.\n\nDates : du lundi 1er juin au jeudi 31 décembre\n\nLe trafic est interrompu entre Châtelet Les Halles et Aérop. C De Gaulle 2 et entre Châtelet Les Halles et Mitry - Claye.\n\nUn dispositif de bus de remplacement sera mis en place au départ du Gare du Nord.\n\nPour plus d'informations, consultez le site du RER B\n\nMotif : travaux sur le réseau ferroviaire.",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20260702T150909"
-                },
-                {
-                    "id": "256ec346-68b3-4ad9-af25-f3a1e163fcb2",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "RER B : trafic perturbé sur toute la ligne",
-                    "message": "Le trafic est perturbé sur l'ensemble de la ligne.\n\nPour plus d'informations sur cette perturbation, consultez le fil X du RER B.\n\nMotif : panne de signalisation en gare de Châtelet Les Halles.",
-                    "shortMessage": "Trafic fortement perturbé",
-                    "lastUpdate": "20261216T165918"
-                },
-                {
-                    "id": "89063746-a8b7-416d-8555-f652a1d106a2",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "RER B : Aulnay-sous-Bois <-> Aéroport CDG2 14-18/12",
-                    "message": "Période : en semaine à partir de 22h45.\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Aulnay-sous-Bois et Aérop. C De Gaulle 2.\n\nUn dispositif de bus de remplacement sera mis en place entre l'Aéroport Ch. de Gaulle 1 jusqu'à Aulnay-sous-Bois. Pour rejoindre l'Aéroport Ch. de Gaulle 1, empruntez le CDGVAL depuis l'Aéroport Charles de Gaulle 2-TGV.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261021T075742"
+                    "lastUpdate": "20261216T162809"
                 }
             ]
         },
@@ -433,13 +268,13 @@
                     "lastUpdate": "20261203T021249"
                 },
                 {
-                    "id": "111abd6a-a803-4c7f-adcd-b9f0fe5d7670",
+                    "id": "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
                     "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "RER D : Malesherbes -> Juvisy train supprimé.",
-                    "message": "Le train suivant est supprimé :\n\n- JOVA, départ Malesherbes 17h18, arrivée Juvisy 18h18.\n\nProchain train à circuler au départ de Malesherbes:\n\n- JOVA, départ Malesherbes 17h48, arrivée Juvisy 18h48.\n\nPour plus d'informations sur cette perturbation, consultez le fil X du RER D.\n\nMotif : conditions de départ non réunies.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261216T173008"
+                    "cause": "TRAVAUX",
+                    "title": "RER D : Creil <-> Paris Nord 07/12-01/01, en semaine dès 23h10",
+                    "message": "Période : en semaine à partir de 23h10 (sauf les jours fériés).\n\nDates : du lundi 07 décembre au vendredi 01 janvier.\n\nLe trafic est interrompu entre Creil et Paris Gare du Nord.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261211T193817"
                 },
                 {
                     "id": "39531dc8-dde8-4b10-8cb8-c8d4945e5817",
@@ -449,15 +284,88 @@
                     "message": "Le train suivant est supprimé :\n\n- BOVO, départ Juvisy 18h55, arrivée Malesherbes 19h56.\n\nProchain train à circuler au départ de Juvisy :\n\n- BOVO, départ Juvisy 19h10, arrivée Malesherbes 20h11.\n\nPour plus d'informations sur cette perturbation, consultez le fil X du RER D.\n\nMotif : conditions de départ non réunies.",
                     "shortMessage": "Trafic perturbé",
                     "lastUpdate": "20261216T173410"
-                },
+                }
+            ]
+        },
+        "rer-ligne-c": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "C",
+                "label": "RER C",
+                "slug": "rer/ligne-c"
+            },
+            "disruptions": [
                 {
-                    "id": "ce5ab062-4d48-43bb-bf2e-9ac829b4cc2a",
+                    "id": "e451b82a-90e6-4a54-921f-30414f942fea",
                     "severity": "PERTURBEE",
                     "cause": "TRAVAUX",
-                    "title": "RER D : Creil <-> Paris Nord 07/12-01/01, en semaine dès 23h10",
-                    "message": "Période : en semaine à partir de 23h10 (sauf les jours fériés).\n\nDates : du lundi 07 décembre au vendredi 01 janvier.\n\nLe trafic est interrompu entre Creil et Paris Gare du Nord.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "title": "RERC: entre Juvisy- Paris Austerlitz via Choisy du 01/12 au 18/12",
+                    "message": "Période : les soirées.\n\nDates : du mardi 1er au vendredi 18 décembre (sauf samedi, dimanche)\n\nLe trafic est interrompu entre Juvisy et Paris Austerlitz:\n\n- Dernier départ de Juvisy à 22h29\n- Dernier départ de Paris Austerlitz à 22h36\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
                     "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261211T193817"
+                    "lastUpdate": "20261027T105543"
+                },
+                {
+                    "id": "74f2c49c-0af6-4ba5-89bf-da7ec1f2a816",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER C: entre Pont de Rungis et Paris Austerlitz du 01/12 au 18/12",
+                    "message": "Période : les soirées.\n\nDates : du mardi 1er au vendredi 18 décembre (sauf samedi, dimanche).\n\nLe trafic est interrompu entre Pont de Rungis et Paris Austerlitz:\n\n- Dernier départ de Paris Austerlitz à 22h27\n- Dernier départ de Pont de Rungis à 22h08\n\nReport : Lignes de métro 7 ou 14, Tramways T3a , T7, T9, bus de ville 180, 182, 183, 323, 325, 482, 483 ou TVM\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261027T110044"
+                },
+                {
+                    "id": "dace2f12-3dc8-405a-adad-a62d42b6a765",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Adaptation de l’offre de transport",
+                    "message": "RER C : adaptation de l’offre de transport.\n\nPendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261212T063907"
+                },
+                {
+                    "id": "b807ddb6-48bf-4525-95d2-e8d8a51b7e0a",
+                    "severity": "PERTURBEE",
+                    "cause": "INFORMATION",
+                    "title": "Métro 4 :  Fermeture  de la station Saint-Michel",
+                    "message": "Métro 4 : Fermeture de la station Saint-Michel jusqu'au samedi 19 décembre\n\nMotif : Travaux de modernisation de la gare",
+                    "shortMessage": "",
+                    "lastUpdate": "20261210T172009"
+                },
+                {
+                    "id": "e60b4f4f-b051-4150-9635-5784d0d699db",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER C:entre Javel - Versail.Château/St-Quentin du 07/12 au 18/12",
+                    "message": "Période : les soirées.\n\nDates : du lundi 7 au vendredi 18 décembre (sauf samedi, dimanche).\n\nLe trafic est interrompu entre Javel et Versailles Château/ St-Quentin en Yvelines:\n\n- Dernier départ de Javel pour St-Quentin à 23h02\n- Dernier départ de Javel pour Versailles Château à 23h11\n- Dernier départ de St-Quentin à 22h40\n- Dernier départ de Versailles Château à 22h25\n\nDurant la soirée, certains trains sont terminus/origine Chaville Vélizy ou Versailles Chantiers.\n\nReport : bus de ville 169, 171\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261112T145156"
+                },
+                {
+                    "id": "11c030a9-25aa-4a71-be76-ab61c0bfbbba",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER C: entre St-Martin d'Étam. et Paris Auster. 01/12 au18/12",
+                    "message": "Période : les soirées.\n\nDates : du mardi 1er au vendredi 18 décembre (sauf samedi, dimanche).\n\nLe trafic est interrompu entre Saint-Martin d'Étampes et Paris Austerlitz:\n\n- Dernier départ de Saint-Martin d'Étampes à 21h41\n- Dernier départ de Paris Austerlitz à 22h31 jusqu'au 11/12/26. A partir du 14/12/26 à 23h01\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261210T121623"
+                },
+                {
+                    "id": "69e71a0f-7e50-4e60-82ff-12c760e619e7",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER C : entre Dourdan et Paris Austerlitz du 01/12 au 18/12",
+                    "message": "Période : les soirées.\n\nDates : du mardi 1er au vendredi 18 décembre (sauf samedi, dimanche).\n\nLe trafic est interrompu entre Dourdan et Paris Austerlitz:\n\n- Dernier départ de Dourdan 21h07\n- Dernier départ de Paris Austerlitz à 21h17\n\nA partir de 21h45, les trains au départ de Paris Austerlitz sont terminus Brétigny.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261027T102849"
+                },
+                {
+                    "id": "6f5a31a4-60f9-4b48-9d59-475b136fd264",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER C : entre Avenue Henri Martin et Pontoise du 01/12 au 18/12",
+                    "message": "Période : les soirées.\n\nDates : du mardi 1er au vendredi 18 décembre (sauf samedi, dimanche).\n\nLe trafic est interrompu entre Avenue Henri Martin et Montigny - Beauchamp / Pontoise :\n- Dernier départ d'Avenue Henri Martin pour Pontoise à 21h41\n- Dernier départ d'Avenue Henri Martin pour Montigny B. à 22h55\n- Dernier départ de Pontoise à 21h58\n- Dernier départ de Montigny Beauchamp à 22h25\n\nReport : ligne H , métros, tramway ou bus de ville 138 entre St-Ouen et Ermont Eaubonne.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261027T140843"
                 }
             ]
         },
@@ -469,15 +377,6 @@
                 "slug": "rer/ligne-e"
             },
             "disruptions": [
-                {
-                    "id": "5064c85f-1877-4594-a4a0-c9415b24ab1e",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "RER E : Nanterre – Villiers/Tournan 14 – 18/12",
-                    "message": "Période : en semaine à partir de 22h15.\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Nanterre-la-Folie et Villiers-sur-Marne et entre Nanterre-la-Folie et Tournan.\nLe dernier train VONY, au départ de Nanterre-la-Folie est prévu à 22h08.\nLe dernier train NOVY, au départ de Villiers-sur-Marne est prévu à 22h19.\nLe dernier train TONU, au départ de Nanterre-la-Folie est prévu à 22h25.\nLe dernier train NATU, au départ de Tournan est prévu à 21h53.\n\nUn service de bus de remplacement est mis en place avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d’itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261104T091741"
-                },
                 {
                     "id": "f6572214-88c3-4ef0-8379-f0aca53ef367",
                     "severity": "PERTURBEE",
@@ -495,6 +394,98 @@
                     "message": "Période : en semaine à partir de 22h30\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Nanterre-la-Folie et Chelles - Gournay.\nLe dernier train NOCY de Chelles Gournay vers Nanterre-la-Folie est à 22h25.\nLe dernier train CONY de Nanterre-la-Folie vers Chelles – Gournay est à 22h44.\n\nUn service de bus de remplacement est mis en place avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux\n\nMotif : travaux sur le réseau ferré.",
                     "shortMessage": "Trafic perturbé",
                     "lastUpdate": "20261104T091241"
+                },
+                {
+                    "id": "5064c85f-1877-4594-a4a0-c9415b24ab1e",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER E : Nanterre – Villiers/Tournan 14 – 18/12",
+                    "message": "Période : en semaine à partir de 22h15.\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Nanterre-la-Folie et Villiers-sur-Marne et entre Nanterre-la-Folie et Tournan.\nLe dernier train VONY, au départ de Nanterre-la-Folie est prévu à 22h08.\nLe dernier train NOVY, au départ de Villiers-sur-Marne est prévu à 22h19.\nLe dernier train TONU, au départ de Nanterre-la-Folie est prévu à 22h25.\nLe dernier train NATU, au départ de Tournan est prévu à 21h53.\n\nUn service de bus de remplacement est mis en place avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d’itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261104T091741"
+                }
+            ]
+        },
+        "rer-ligne-a": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "A",
+                "label": "RER A",
+                "slug": "rer/ligne-a"
+            },
+            "disruptions": [
+                {
+                    "id": "40aab7fb-7434-4c8b-a2b4-d87e57890767",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER A : Mouvement social local 16/17 décembre",
+                    "message": "RER A - Trafic perturbé entre Nanterre–Préfecture et Cergy–Le Haut/Poissy le 16 et 17 décembre.\n\nPrévoir 3 trains sur 4 toute la journée. Trafic normal sur le reste de la ligne.\n\nLe trafic restera perturbé le vendredi 18 décembre.\n\nPour préparer vos trajets, retrouvez chaque jour à 17h les horaires des trains qui devraient circuler le lendemain sur l’application Ile-de-France Mobilités, sur le site Transilien.com ou sur le site malignea.fr.\n\nNous vous recommandons de vérifier l’état du trafic et les horaires avant de vous rendre en gare, selon les aléas rencontrés en temps réel, d’autres suppressions pourraient intervenir.\n\nMotif : Mouvement social local",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261216T174412"
+                },
+                {
+                    "id": "3e82d823-bb0f-4176-9bfc-58f797593e13",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER A : Marne-la-Vallée C -> St-Germain-en-L. trafic perturbé",
+                    "message": "Le trafic est perturbé de Marne-la-Vallée Chessy vers Saint-Germain-en-Laye.\n\nPour plus d'informations sur cette perturbation, consultez le fil X du RER A.\n\nMotif : panne d'un train à Noisy Champs.",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261216T180716"
+                }
+            ]
+        },
+        "rer-ligne-b": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "B",
+                "label": "RER B",
+                "slug": "rer/ligne-b"
+            },
+            "disruptions": [
+                {
+                    "id": "b3c6f24f-de37-4e47-9112-4dca0abe4b8a",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER B : trafic perturbé sur toute la ligne",
+                    "message": "Le trafic est perturbé sur l'ensemble de la ligne.\n\nPour plus d'informations sur cette perturbation, consultez le fil X du RER B.\n\nMotif : panne de signalisation en gare de Châtelet Les Halles.",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261216T165918"
+                },
+                {
+                    "id": "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER B : Châtelet <-> Aéroport CDG2 - Mitry - Claye 01/06-31/12",
+                    "message": "Période : en semaine à partir de 22h45.\n\nDates : du lundi 1er juin au jeudi 31 décembre\n\nLe trafic est interrompu entre Châtelet Les Halles et Aérop. C De Gaulle 2 et entre Châtelet Les Halles et Mitry - Claye.\n\nUn dispositif de bus de remplacement sera mis en place au départ du Gare du Nord.\n\nPour plus d'informations, consultez le site du RER B\n\nMotif : travaux sur le réseau ferroviaire.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20260702T150909"
+                },
+                {
+                    "id": "fe668353-1b21-4d5e-961a-83d256bf8f33",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER B : Aéroport CDG2/Mitry <-> Châtelet Les H.",
+                    "message": "Période : en semaine à partir de 22h45 (sauf jour férié).\n\nDates : toute l'année sauf les 25 septembre, 2 et 5 octobre et 11 et 13 novembre\n\nLe trafic est interrompu entre Châtelet les Halles et Aéroport Charles de Gaulle/Mitry-Claye\n\nUn dispositif de bus de remplacement sera mis en place au départ du Gare du Nord.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferroviaire",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261020T135500"
+                },
+                {
+                    "id": "256ec346-68b3-4ad9-af25-f3a1e163fcb2",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER B : trafic perturbé sur toute la ligne",
+                    "message": "Le trafic est perturbé sur l'ensemble de la ligne.\n\nPour plus d'informations sur cette perturbation, consultez le fil X du RER B.\n\nMotif : panne de signalisation en gare de Châtelet Les Halles.",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261216T165918"
+                },
+                {
+                    "id": "89063746-a8b7-416d-8555-f652a1d106a2",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER B : Aulnay-sous-Bois <-> Aéroport CDG2 14-18/12",
+                    "message": "Période : en semaine à partir de 22h45.\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Aulnay-sous-Bois et Aérop. C De Gaulle 2.\n\nUn dispositif de bus de remplacement sera mis en place entre l'Aéroport Ch. de Gaulle 1 jusqu'à Aulnay-sous-Bois. Pour rejoindre l'Aéroport Ch. de Gaulle 1, empruntez le CDGVAL depuis l'Aéroport Charles de Gaulle 2-TGV.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261021T075742"
                 }
             ]
         },
@@ -554,6 +545,25 @@
                 }
             ]
         },
+        "transilien-ligne-h": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "H",
+                "label": "Transilien H",
+                "slug": "transilien/ligne-h"
+            },
+            "disruptions": [
+                {
+                    "id": "a94e8727-2913-43f4-b445-5ac7031ace93",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "[Ligne H] : adaptation de l’offre de transport du 24/12 au 01/01",
+                    "message": "Pendant les vacances scolaires du 24 décembre 2026 au 1er janvier 2027, l’offre de transport est adaptée sur votre ligne H.\nCertains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique \"Recherche itinéraires\" (https://www.transilien.com/)",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261216T053510"
+                }
+            ]
+        },
         "transilien-ligne-l": {
             "line": {
                 "mode": "LocalTrain",
@@ -563,15 +573,6 @@
             },
             "disruptions": [
                 {
-                    "id": "80f0cbda-f6b1-4cc3-9959-8b6e08fd46da",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne L : Paris St-Lazare-Nanterre U et Paris-Maisons-L. 14-18/12",
-                    "message": "Période : en semaine à partir de 22h.\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Paris Saint-Lazare et Nanterre Université et entre Paris Saint-Lazare et Maisons-Laffitte.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261214T161222"
-                },
-                {
                     "id": "0149d375-96f6-4b70-aab2-ebb441c4242a",
                     "severity": "PERTURBEE",
                     "cause": "PERTURBATION",
@@ -579,6 +580,15 @@
                     "message": "Trafic fortement perturbé mercredi 16 décembre 2026\n\n1 train sur 2 en moyenne devrait circuler sur la ligne L.\n\nLe mouvement social en cours pourrait entraîner également des perturbations durant les prochains jours. Nous suivons l'évolution de la situation et vous tiendrons régulièrement informés.\n\nNous vous invitons à limiter au maximum vos déplacements ou à privilégier les itinéraires alternatifs comme par exemple le RER A, RER E à la Défense, la ligne U pour les gares de La Défense à St Cloud et Versailles, les Métros 13 et 14 pour Asnières et Pont Cardinet.\n\nPour préparer votre trajet, rendez-vous dès 17h sur le calculateur d’itinéraires. Les horaires annoncés sont susceptibles d'évoluer selon la situation. Nous vous conseillons vivement de les vérifier avant de vous rendre en gare.\n\nMotif : Mouvement social local",
                     "shortMessage": "Trafic perturbé",
                     "lastUpdate": "20261215T131409"
+                },
+                {
+                    "id": "80f0cbda-f6b1-4cc3-9959-8b6e08fd46da",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne L : Paris St-Lazare-Nanterre U et Paris-Maisons-L. 14-18/12",
+                    "message": "Période : en semaine à partir de 22h.\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Paris Saint-Lazare et Nanterre Université et entre Paris Saint-Lazare et Maisons-Laffitte.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261214T161222"
                 },
                 {
                     "id": "4f85a238-f340-4042-8de4-c69970724217",
@@ -600,6 +610,70 @@
                 }
             ]
         },
+        "transilien-ligne-p": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "P",
+                "label": "Transilien P",
+                "slug": "transilien/ligne-p"
+            },
+            "disruptions": [
+                {
+                    "id": "384818b5-6f1f-4334-b5f5-71e2ed862077",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "17/12/2026 : Offre de transport adaptée sur votre ligne.",
+                    "message": "Le 17/12/2026, l’offre de transport est adaptée sur votre ligne.\n\nQuelques suppressions sont à prévoir sur l'axe Paris-Est - Meaux :\n\nAu départ de Paris-Est : les trains MICI, départs initialement prévus à 07H01, 18H01 et 19H46 sont supprimés.\n\nAu départ de Meaux : les trains PICI, départs initialement prévus à 06H05, 07H50 et 18H50 sont supprimés.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez vos horaires sur l’appli Ile-de-France Mobilités, le site Transilien.com, SNCF Connect ou votre appli de mobilité.\n\nMotif : difficultés liées à une absence de personnel.",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261216T144019"
+                },
+                {
+                    "id": "7c22237e-a03e-4269-b135-61ff2276e9ca",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne P : Paris Est - Provins 14 – 18/12",
+                    "message": "Période : en semaine à partir de 21h30\n\nDates : du lundi 14 au vendredi 18 décembre\n\nLe trafic est interrompu entre Paris Est et Provins.\nLe dernier train PIBU de Provins vers Paris Est part à 20h46.\nLe dernier train XIBU de Paris Est vers Provins part à 21h47.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261102T114316"
+                },
+                {
+                    "id": "3f1e9f10-8e53-4b81-a6d4-6b475de9b459",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne P : Adaptation de l'offre de transport du 21/12 au 03/01.",
+                    "message": "Ligne P : adaptation de l’offre de transport\n\nPendant les vacances scolaires du 21/12 au 03/01, l’offre de transport est adaptée sur votre ligne P. Certains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique recherche itinéraires, la veille à 17H.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261214T142411"
+                },
+                {
+                    "id": "7f754274-0b27-4502-8dec-da996084a4aa",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne P : Paris Est - Coulommiers 14 – 18/12",
+                    "message": "Période : la semaine à partir de 22h00\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Paris Est et Coulommiers.\nLe dernier train PITU de Coulommiers vers Paris Est est à 21h38.\nLe dernier train CITU de Paris Est vers Coulommiers est à 22h17.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261102T114247"
+                },
+                {
+                    "id": "fc2108ae-d287-4bbb-86aa-6ee4929e3798",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne P : Paris Est - Château-Th. du 14 – 18/12",
+                    "message": "Période : en semaine à partir de 22h00\n\nDates : du lundi 14 au vendredi 18 décembre\n\nLe trafic est interrompu entre Paris Est et Château Thierry.\nLe dernier train PIMO de Château-Thierry vers Paris Est est à 21h04.\nLe dernier train ZIMO de Paris Est vers Château-Thierry est à 22h49.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261102T112058"
+                },
+                {
+                    "id": "c844f5be-d9ba-4d02-8951-9b26bb2f8534",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne P : Paris Est – Meaux 14 – 18/12",
+                    "message": "Période : la semaine à partir de 22h20\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Paris Est et Meaux.\nLe dernier train PICI de Meaux vers Paris Est est à 21h50.\nLe dernier train MICI de Paris Est vers Meaux est à 23h01.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d’itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261121T130539"
+                }
+            ]
+        },
         "transilien-ligne-j": {
             "line": {
                 "mode": "LocalTrain",
@@ -609,6 +683,24 @@
             },
             "disruptions": [
                 {
+                    "id": "c1a557fd-13e2-448e-8dbe-12e0ee5233e1",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne J : Issou Porcheville <> Mantes via Conflans 23/11-24/12",
+                    "message": "Période : en semaine, à partir de 21h00.\n\nDates : du lundi 23 novembre au jeudi 24 décembre.\n\nLes deux derniers trains au départ de Paris Saint-Lazare vers Mantes la Jolie via Conflans Sainte-Honorine sont rendus terminus en gare de Issou Porcheville.\n\nUn service de bus de remplacement est mis en place de Issou Porcheville vers Mantes la Jolie, avec desserte des gares intermédiaires.\n\nLe dernier train à circuler normalement :\n- Paris Saint-Lazare vers Mantes la Jolie via Conflans Sainte-Honorine : 21h16\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261214T123126"
+                },
+                {
+                    "id": "1d247c2c-70db-440a-95b6-840ca43872ec",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne J : Argenteuil <> Ermont / conflans Ste-H. du 07 au 18/12",
+                    "message": "Période : en semaine, à partir de 22h10.\n\nDates : du lundi 07 au vendredi 18 décembre.\n\nAxe Paris Saint-Lazare <> Ermont Eaubonne :\n- Le trafic est interrompu entre Argenteuil <> Ermont Eaubonne.\n\nLes gares de Bois Colombes, Colombes et Le Stade ne sont pas desservies entre Paris Saint-Lazare <> Argenteuil.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires, entre :\n- Asnières sur Seine <> Argenteuil.\n- Asnières sur Seine <> Ermont Eaubonne,\n\nLes derniers trains à circuler normalement :\n- Paris Saint-Lazare vers Ermont Eaubonne : 22h14\n- Ermont Eaubonne vers Paris Saint-Lazare : 22h25\n\nInformations complémentaires :\n- Le train de 22h01 au départ de Paris Saint-Lazare vers Ermont-Eaubonne est rendu terminus en gare de Argenteuil et dessert toutes les gares de Asnières sur Seine jusqu’à Argenteuil.\n- Le train de 00h32 au départ de Conflans Sainte-Honorine vers Paris Saint-Lazare est supprimé.\n\nLes horaires du calculateur d’itinéraire tiennent compte des travaux.\n\nMotif : travaux.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261214T123911"
+                },
+                {
                     "id": "b68d5a0f-4e2d-4153-bb87-21d69a6d9361",
                     "severity": "PERTURBEE",
                     "cause": "PERTURBATION",
@@ -616,6 +708,24 @@
                     "message": "L’offre de transport de la ligne J est réduite en raison d’une capacité de maintenance des trains limitée.\n\nPour préparer votre trajet du lendemain, rendez-vous chaque jour à 17h sur la rubrique \"Recherche Itinéraire\" sur l'application île de France Mobilités ou sur le site Transilien.com.\n\nAvant de vous rendre en gare, nous vous recommandons de consulter l’état du trafic et vérifier l'horaire de votre train dans les prochains départs.\n\nPour en savoir plus et suivre les actions en cours, rendez-vous sur le blog de la Ligne J .\n\nMotif : capacité de maintenance des trains limitée.",
                     "shortMessage": "Trafic perturbé",
                     "lastUpdate": "20261214T131606"
+                },
+                {
+                    "id": "792291fb-e324-4f65-a5c7-e80c3a881caa",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne J : Conflans Ste-Honorine <> Mantes la Jolie du 11 au 15/01",
+                    "message": "Période : à partir de 21h00.\n\nDates : du lundi 11 au vendredi 15 janvier.\n\nLe trafic est interrompu entre Conflans Sainte Honorine <> Mantes la Jolie.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires, entre Conflans Sainte Honorine <> Mantes la Jolie.\n\nLes derniers trains à circuler normalement :\n- Paris Saint-Lazare vers Mantes la Jolie via Conflans Sainte-Honorine : 21h16\n- Mantes la Jolie vers Paris Saint-Lazare via Conflans Sainte-Honorine : 21h02\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261214T131806"
+                },
+                {
+                    "id": "f587b24d-baa3-4e4a-8577-5a49cdab5e3f",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne J : Paris St-Lazare <> Mantes la Jolie 21 au 23/12",
+                    "message": "Période : à partir de 22h40.\n\nDates : du lundi 21 au mercredi 23 décembre.\n\nLes deux derniers trains au départ de Paris Saint-Lazare et à destination de Mantes la Jolie via Poissy sont supprimés.\n\nLe dernier train de Mantes la jolie via Poissy vers Paris Saint-Lazare est supprimé.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires, entre :\n- Sartrouville <> Les Mureaux.\n- Sartrouville <> Mantes la Jolie.\n\nPour rejoindre les gares de Houilles Carrières sur Seine et Poissy, nous vous conseillons d’emprunter le RER A branche Poissy.\n\nLes derniers trains à circuler normalement :\n- Paris Saint-Lazare vers Mantes la Jolie via Poissy : 23h17\n- Mantes la Jolie vers Paris Saint-Lazare via Poissy : 22h43\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261214T124514"
                 },
                 {
                     "id": "5a2a511f-ad9a-4cf1-96a1-536c0f5e524a",
@@ -634,42 +744,6 @@
                     "message": "Période : à partir de 21h00.\n\nDates : du lundi 04 au vendredi 08 janvier.\n\nLes deux derniers trains au départ de Paris Saint-Lazare vers Mantes la Jolie via Conflans Sainte-Honorine sont rendus terminus en gare de Issou Porcheville.\n\nUn service de bus de remplacement est mis en place de Issou Porcheville vers Mantes la Jolie, avec desserte des gares intermédiaires.\n\nLe dernier train à circuler normalement :\n- Paris Saint-Lazare vers Mantes la Jolie via Conflans Sainte-Honorine : 21h16\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux.",
                     "shortMessage": "Trafic perturbé",
                     "lastUpdate": "20261214T131510"
-                },
-                {
-                    "id": "1d247c2c-70db-440a-95b6-840ca43872ec",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne J : Argenteuil <> Ermont / conflans Ste-H. du 07 au 18/12",
-                    "message": "Période : en semaine, à partir de 22h10.\n\nDates : du lundi 07 au vendredi 18 décembre.\n\nAxe Paris Saint-Lazare <> Ermont Eaubonne :\n- Le trafic est interrompu entre Argenteuil <> Ermont Eaubonne.\n\nLes gares de Bois Colombes, Colombes et Le Stade ne sont pas desservies entre Paris Saint-Lazare <> Argenteuil.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires, entre :\n- Asnières sur Seine <> Argenteuil.\n- Asnières sur Seine <> Ermont Eaubonne,\n\nLes derniers trains à circuler normalement :\n- Paris Saint-Lazare vers Ermont Eaubonne : 22h14\n- Ermont Eaubonne vers Paris Saint-Lazare : 22h25\n\nInformations complémentaires :\n- Le train de 22h01 au départ de Paris Saint-Lazare vers Ermont-Eaubonne est rendu terminus en gare de Argenteuil et dessert toutes les gares de Asnières sur Seine jusqu’à Argenteuil.\n- Le train de 00h32 au départ de Conflans Sainte-Honorine vers Paris Saint-Lazare est supprimé.\n\nLes horaires du calculateur d’itinéraire tiennent compte des travaux.\n\nMotif : travaux.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261214T123911"
-                },
-                {
-                    "id": "792291fb-e324-4f65-a5c7-e80c3a881caa",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne J : Conflans Ste-Honorine <> Mantes la Jolie du 11 au 15/01",
-                    "message": "Période : à partir de 21h00.\n\nDates : du lundi 11 au vendredi 15 janvier.\n\nLe trafic est interrompu entre Conflans Sainte Honorine <> Mantes la Jolie.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires, entre Conflans Sainte Honorine <> Mantes la Jolie.\n\nLes derniers trains à circuler normalement :\n- Paris Saint-Lazare vers Mantes la Jolie via Conflans Sainte-Honorine : 21h16\n- Mantes la Jolie vers Paris Saint-Lazare via Conflans Sainte-Honorine : 21h02\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261214T131806"
-                },
-                {
-                    "id": "c1a557fd-13e2-448e-8dbe-12e0ee5233e1",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne J : Issou Porcheville <> Mantes via Conflans 23/11-24/12",
-                    "message": "Période : en semaine, à partir de 21h00.\n\nDates : du lundi 23 novembre au jeudi 24 décembre.\n\nLes deux derniers trains au départ de Paris Saint-Lazare vers Mantes la Jolie via Conflans Sainte-Honorine sont rendus terminus en gare de Issou Porcheville.\n\nUn service de bus de remplacement est mis en place de Issou Porcheville vers Mantes la Jolie, avec desserte des gares intermédiaires.\n\nLe dernier train à circuler normalement :\n- Paris Saint-Lazare vers Mantes la Jolie via Conflans Sainte-Honorine : 21h16\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261214T123126"
-                },
-                {
-                    "id": "f587b24d-baa3-4e4a-8577-5a49cdab5e3f",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne J : Paris St-Lazare <> Mantes la Jolie 21 au 23/12",
-                    "message": "Période : à partir de 22h40.\n\nDates : du lundi 21 au mercredi 23 décembre.\n\nLes deux derniers trains au départ de Paris Saint-Lazare et à destination de Mantes la Jolie via Poissy sont supprimés.\n\nLe dernier train de Mantes la jolie via Poissy vers Paris Saint-Lazare est supprimé.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires, entre :\n- Sartrouville <> Les Mureaux.\n- Sartrouville <> Mantes la Jolie.\n\nPour rejoindre les gares de Houilles Carrières sur Seine et Poissy, nous vous conseillons d’emprunter le RER A branche Poissy.\n\nLes derniers trains à circuler normalement :\n- Paris Saint-Lazare vers Mantes la Jolie via Poissy : 23h17\n- Mantes la Jolie vers Paris Saint-Lazare via Poissy : 22h43\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261214T124514"
                 }
             ]
         },
@@ -681,6 +755,15 @@
                 "slug": "transilien/ligne-n"
             },
             "disruptions": [
+                {
+                    "id": "0971cceb-467a-4136-9bc9-e4913724fa43",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne N : Paris Montp. <-> Rambouillet 14-18/12",
+                    "message": "Période : en semaine de soirée.\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Paris Montparnasse et Rambouillet.\n\nDernier train au départ de Paris Montparnasse vers Rambouillet : ROPO de 23h35.\nDernier train au départ de Rambouillet vers Paris Montparnasse : PORO de 22h25.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferroviaire.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261013T161005"
+                },
                 {
                     "id": "2d546c8b-0e45-4946-a224-c37d15d13592",
                     "severity": "PERTURBEE",
@@ -698,79 +781,6 @@
                     "message": "Période : en semaine de soirée.\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Paris Montparnasse et Versailles Chantiers en soirée.\n\nDernier départ de Paris Montparnasse à destination de Versailles Chantiers : le GOPI de 00h05.\nDernier train de Versailles Chantiers à destination de Paris Montparnasse : le POGI de 00h30.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.",
                     "shortMessage": "Arrêt(s) non desservi(s)",
                     "lastUpdate": "20261126T103743"
-                },
-                {
-                    "id": "0971cceb-467a-4136-9bc9-e4913724fa43",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne N : Paris Montp. <-> Rambouillet 14-18/12",
-                    "message": "Période : en semaine de soirée.\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Paris Montparnasse et Rambouillet.\n\nDernier train au départ de Paris Montparnasse vers Rambouillet : ROPO de 23h35.\nDernier train au départ de Rambouillet vers Paris Montparnasse : PORO de 22h25.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferroviaire.",
-                    "shortMessage": "Arrêt(s) non desservi(s)",
-                    "lastUpdate": "20261013T161005"
-                }
-            ]
-        },
-        "transilien-ligne-p": {
-            "line": {
-                "mode": "LocalTrain",
-                "shortName": "P",
-                "label": "Transilien P",
-                "slug": "transilien/ligne-p"
-            },
-            "disruptions": [
-                {
-                    "id": "fc2108ae-d287-4bbb-86aa-6ee4929e3798",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne P : Paris Est - Château-Th. du 14 – 18/12",
-                    "message": "Période : en semaine à partir de 22h00\n\nDates : du lundi 14 au vendredi 18 décembre\n\nLe trafic est interrompu entre Paris Est et Château Thierry.\nLe dernier train PIMO de Château-Thierry vers Paris Est est à 21h04.\nLe dernier train ZIMO de Paris Est vers Château-Thierry est à 22h49.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261102T112058"
-                },
-                {
-                    "id": "384818b5-6f1f-4334-b5f5-71e2ed862077",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "17/12/2026 : Offre de transport adaptée sur votre ligne.",
-                    "message": "Le 17/12/2026, l’offre de transport est adaptée sur votre ligne.\n\nQuelques suppressions sont à prévoir sur l'axe Paris-Est - Meaux :\n\nAu départ de Paris-Est : les trains MICI, départs initialement prévus à 07H01, 18H01 et 19H46 sont supprimés.\n\nAu départ de Meaux : les trains PICI, départs initialement prévus à 06H05, 07H50 et 18H50 sont supprimés.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez vos horaires sur l’appli Ile-de-France Mobilités, le site Transilien.com, SNCF Connect ou votre appli de mobilité.\n\nMotif : difficultés liées à une absence de personnel.",
-                    "shortMessage": "Trafic fortement perturbé",
-                    "lastUpdate": "20261216T144019"
-                },
-                {
-                    "id": "7f754274-0b27-4502-8dec-da996084a4aa",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne P : Paris Est - Coulommiers 14 – 18/12",
-                    "message": "Période : la semaine à partir de 22h00\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Paris Est et Coulommiers.\nLe dernier train PITU de Coulommiers vers Paris Est est à 21h38.\nLe dernier train CITU de Paris Est vers Coulommiers est à 22h17.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261102T114247"
-                },
-                {
-                    "id": "3f1e9f10-8e53-4b81-a6d4-6b475de9b459",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "Ligne P : Adaptation de l'offre de transport du 21/12 au 03/01.",
-                    "message": "Ligne P : adaptation de l’offre de transport\n\nPendant les vacances scolaires du 21/12 au 03/01, l’offre de transport est adaptée sur votre ligne P. Certains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique recherche itinéraires, la veille à 17H.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261214T142411"
-                },
-                {
-                    "id": "7c22237e-a03e-4269-b135-61ff2276e9ca",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne P : Paris Est - Provins 14 – 18/12",
-                    "message": "Période : en semaine à partir de 21h30\n\nDates : du lundi 14 au vendredi 18 décembre\n\nLe trafic est interrompu entre Paris Est et Provins.\nLe dernier train PIBU de Provins vers Paris Est part à 20h46.\nLe dernier train XIBU de Paris Est vers Provins part à 21h47.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261102T114316"
-                },
-                {
-                    "id": "c844f5be-d9ba-4d02-8951-9b26bb2f8534",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne P : Paris Est – Meaux 14 – 18/12",
-                    "message": "Période : la semaine à partir de 22h20\n\nDates : du lundi 14 au vendredi 18 décembre.\n\nLe trafic est interrompu entre Paris Est et Meaux.\nLe dernier train PICI de Meaux vers Paris Est est à 21h50.\nLe dernier train MICI de Paris Est vers Meaux est à 23h01.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d’itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261121T130539"
                 }
             ]
         },
@@ -783,15 +793,6 @@
             },
             "disruptions": [
                 {
-                    "id": "9def268b-5459-42b5-b855-3bf8b17e3782",
-                    "severity": "PERTURBEE",
-                    "cause": "TRAVAUX",
-                    "title": "Ligne R : modification des horaires des trains décembre.",
-                    "message": "Période : Du lundi au dimanche.\n\nDates : du 1er au 31 décembre.\n\nLes horaires de départ, d'arrivée ou de passage en gare de certains trains de la ligne R peuvent être avancés et vos temps de trajet peuvent être impactés.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux de maintenance et de création du réseau",
-                    "shortMessage": "Trafic perturbé",
-                    "lastUpdate": "20261203T011742"
-                },
-                {
                     "id": "8c295831-c975-4c2c-9df5-bbf1c0aadd29",
                     "severity": "PERTURBEE",
                     "cause": "TRAVAUX",
@@ -801,13 +802,13 @@
                     "lastUpdate": "20261129T225140"
                 },
                 {
-                    "id": "5392e4e0-8255-4203-86b7-9ebbd33ac801",
-                    "severity": "INFORMATION",
-                    "cause": "INFORMATION",
-                    "title": "TER BFC : Arrêt Champagne / Seine non desservi le 16/12.",
-                    "message": "Le mercredi 16 décembre le train TER BFC suivant ne marque pas l’arrêt en gare de champagne :\n\n- 891003 : Départ de la gare de Paris Gare de Lyon à 18h13, passage en gare de Champagne / Seine à 18h55.\n\nMotif : Train TER BFC retenu en atelier de maintenance.",
-                    "shortMessage": "",
-                    "lastUpdate": "20261216T133004"
+                    "id": "9def268b-5459-42b5-b855-3bf8b17e3782",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne R : modification des horaires des trains décembre.",
+                    "message": "Période : Du lundi au dimanche.\n\nDates : du 1er au 31 décembre.\n\nLes horaires de départ, d'arrivée ou de passage en gare de certains trains de la ligne R peuvent être avancés et vos temps de trajet peuvent être impactés.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux de maintenance et de création du réseau",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261203T011742"
                 },
                 {
                     "id": "c2566f1b-e6dc-4a34-bf70-09e413aed438",
@@ -817,25 +818,15 @@
                     "message": "La composition des trains suivants est réduite :\n\n- Train GAMO départ Paris Gare de Lyon 06h16, arrivée Montargis 07h55.\n\n- Train PUMA départ Montereau 07h44, arrivée Paris Gare de Lyon 08h43.\n\nRetrouvez tous les horaires de vos trains dans la rubrique Itinéraires ou Prochains départs",
                     "shortMessage": "",
                     "lastUpdate": "20261216T050602"
-                }
-            ]
-        },
-        "transilien-ligne-h": {
-            "line": {
-                "mode": "LocalTrain",
-                "shortName": "H",
-                "label": "Transilien H",
-                "slug": "transilien/ligne-h"
-            },
-            "disruptions": [
+                },
                 {
-                    "id": "a94e8727-2913-43f4-b445-5ac7031ace93",
-                    "severity": "PERTURBEE",
-                    "cause": "PERTURBATION",
-                    "title": "[Ligne H] : adaptation de l’offre de transport du 24/12 au 01/01",
-                    "message": "Pendant les vacances scolaires du 24 décembre 2026 au 1er janvier 2027, l’offre de transport est adaptée sur votre ligne H.\nCertains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique \"Recherche itinéraires\" (https://www.transilien.com/)",
-                    "shortMessage": "Trafic fortement perturbé",
-                    "lastUpdate": "20261216T053510"
+                    "id": "5392e4e0-8255-4203-86b7-9ebbd33ac801",
+                    "severity": "INFORMATION",
+                    "cause": "INFORMATION",
+                    "title": "TER BFC : Arrêt Champagne / Seine non desservi le 16/12.",
+                    "message": "Le mercredi 16 décembre le train TER BFC suivant ne marque pas l’arrêt en gare de champagne :\n\n- 891003 : Départ de la gare de Paris Gare de Lyon à 18h13, passage en gare de Champagne / Seine à 18h55.\n\nMotif : Train TER BFC retenu en atelier de maintenance.",
+                    "shortMessage": "",
+                    "lastUpdate": "20261216T133004"
                 }
             ]
         },
