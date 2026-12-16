@@ -46,9 +46,10 @@ class ClaudeClient
 
     /**
      * Modele par defaut.
-     * Sonnet 4.5 est le meilleur rapport qualite/prix pour la redaction editoriale.
+     * claude-sonnet-4-5 a ete retire le 2026-11-30 (HTTP 404) : passage a Sonnet 5.5.
+     * Surcharge possible via la variable d'environnement CLAUDE_MODEL.
      */
-    private const DEFAULT_MODEL = 'claude-sonnet-4-5';
+    private const DEFAULT_MODEL = 'claude-sonnet-5-5';
 
     /**
      * Timeout des requetes en secondes.
@@ -330,11 +331,20 @@ class ClaudeClient
         return $this->lastResponse;
     }
 
+    /** Dernier message d'erreur (utilise par scripts/generate-article.php). */
+    private ?string $lastError = null;
+
+    public function getLastError(): string
+    {
+        return $this->lastError ?? 'erreur inconnue';
+    }
+
     /**
      * Log une erreur vers error_log PHP.
      */
     private function logError(string $message): void
     {
+        $this->lastError = $message;
         @error_log('[ClaudeClient] ' . $message);
     }
 }
