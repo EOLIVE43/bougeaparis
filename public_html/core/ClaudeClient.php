@@ -138,7 +138,7 @@ class ClaudeClient
         $payload = [
             'model'       => $this->model,
             'max_tokens'  => $maxTokens,
-            'temperature' => $temperature,
+            // 'temperature' retire : refuse par claude-sonnet-5-5 (HTTP 400, deprecated).
             'system'      => $systemPrompt,
             'messages'    => [
                 [
