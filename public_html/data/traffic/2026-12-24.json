@@ -1,0 +1,600 @@
+{
+    "generated_at": "2026-12-24T11:06:58+00:00",
+    "date": "2026-12-24",
+    "article_slug": "2026-12-24-bulletin-analyse",
+    "article_url": "/info-trafic/2026-12-24-bulletin-analyse/",
+    "total_disruptions": 37,
+    "stats_total": {
+        "bloquante": 4,
+        "perturbee": 27,
+        "information": 6,
+        "total": 37
+    },
+    "stats_by_mode": {
+        "metro": {
+            "bloquante": 3,
+            "perturbee": 9,
+            "information": 0,
+            "total": 12
+        },
+        "rer": {
+            "bloquante": 1,
+            "perturbee": 7,
+            "information": 0,
+            "total": 8
+        },
+        "tramway": {
+            "bloquante": 0,
+            "perturbee": 1,
+            "information": 5,
+            "total": 6
+        },
+        "transilien": {
+            "bloquante": 0,
+            "perturbee": 10,
+            "information": 1,
+            "total": 11
+        },
+        "bus": {
+            "bloquante": 0,
+            "perturbee": 0,
+            "information": 0,
+            "total": 0
+        }
+    },
+    "lines": {
+        "metro-ligne-1": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "1",
+                "label": "Métro 1",
+                "slug": "metro/ligne-1"
+            },
+            "disruptions": [
+                {
+                    "id": "168bd2ca-e04d-4916-8dbc-15e0ff23339e",
+                    "severity": "BLOQUANTE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 1 : Gêne à la fermeture des portes de quai - Arrêt non desservi",
+                    "message": "L'arrêt n'est pas desservi à Bastille vers Château de Vincennes en raison d'une gêne à la fermeture des portes de quai.",
+                    "shortMessage": "Arrêt non desservi",
+                    "lastUpdate": "20261224T120009"
+                },
+                {
+                    "id": "e923be36-d908-472e-acfc-422712446760",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 1 : Panne de portes de train - Train stationne",
+                    "message": "Un train stationne à Tuileries vers Château de Vincennes en raison d'une panne de portes de train .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20261224T114609"
+                }
+            ]
+        },
+        "metro-ligne-8": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "8",
+                "label": "Métro 8",
+                "slug": "metro/ligne-8"
+            },
+            "disruptions": [
+                {
+                    "id": "8b4afb19-69a1-4b52-98b7-6f4147287957",
+                    "severity": "BLOQUANTE",
+                    "cause": "TRAVAUX",
+                    "title": "Métro 8 : Travaux de rénovation - Arrêt non desservi",
+                    "message": "Jusqu'au 22 avril 2027 inclus, l'arrêt n'est pas desservi à République en raison de travaux de rénovation",
+                    "shortMessage": "Arrêt non desservi",
+                    "lastUpdate": "20261207T175020"
+                }
+            ]
+        },
+        "metro-ligne-13": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "13",
+                "label": "Métro 13",
+                "slug": "metro/ligne-13"
+            },
+            "disruptions": [
+                {
+                    "id": "f54dbb07-3905-442f-b8bd-f5ce4afa0025",
+                    "severity": "BLOQUANTE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 13 : Bagage oublié dans un train - Trafic interrompu",
+                    "message": "Trafic interrompu entre Asnières - Gennevilliers et La Fourche et perturbé sur le reste de la ligne en raison d'un bagage oublié dans un train à Gabriel Péri.\nReprise estimée : 12:30.\nVeuillez emprunter des itinéraires alternatifs et vous rapprocher des agents RATP.",
+                    "shortMessage": "Trafic interrompu",
+                    "lastUpdate": "20261224T120017"
+                },
+                {
+                    "id": "73ecb362-bbd8-423a-9f92-aca02ad47580",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 13 : Incident (intervention conducteur) - Trains stationnent",
+                    "message": "Des trains stationnent entre Asnières - Gennevilliers - Les Courtilles et Gabriel Péri vers Châtillon - Montrouge en raison d'un incident nécessitant l’intervention du conducteur à Asnières - Gennevilliers - Les Courtilles .",
+                    "shortMessage": "Trains stationnent",
+                    "lastUpdate": "20261224T110609"
+                },
+                {
+                    "id": "f48f9612-a55e-4172-9d1d-bf05187337fe",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 13 : Incident (intervention conducteur) - Train stationne",
+                    "message": "Un train stationne à Saint-Denis – Université vers Châtillon - Montrouge en raison d'un incident nécessitant l’intervention du conducteur .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20261224T113008"
+                },
+                {
+                    "id": "f5393832-68d0-44bf-932e-cb49132381ce",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 13 : Ajustement de l'intervalle entre les trains - Trains stationnent",
+                    "message": "Des trains stationnent sur toute la ligne en raison d'un ajustement de l'intervalle entre les trains à Duroc .",
+                    "shortMessage": "Trains stationnent",
+                    "lastUpdate": "20261224T105809"
+                }
+            ]
+        },
+        "rer-ligne-b": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "B",
+                "label": "RER B",
+                "slug": "rer/ligne-b"
+            },
+            "disruptions": [
+                {
+                    "id": "75922ccc-c9f7-4dc8-ba90-e6edd3885cf4",
+                    "severity": "BLOQUANTE",
+                    "cause": "PERTURBATION",
+                    "title": "RER B: Interruption Antony <> Le Guichet et perturbations",
+                    "message": "Trafic interrompu entre Antony et Le Guichet et très perturbé sur le reste de la ligne jusqu'à nouvel ordre.\n\nUn incendie à Massy Palaiseau a endommagé des installations électriques indispensables à la circulation des trains.\n\nSi possible, merci de limiter vos déplacements\n\nPrévoir 2 trains sur 3 entre Paris Gare du Nord et Antony et 3 trains sur 4 entre Paris Gare du Nord et Mitry-Claye / Aéroport Charles de Gaulle.\n\nLes équipes travaillent pour un retour à la normale dans les meilleurs délais.\n\nDes bus de remplacement sont mis en place entre :\n\n- La Croix de Berny <> Massy-Palaiseau\n- Massy-Palaiseau <> Orsay-Ville\n\nConsultez Île-de-France Mobilités, Transilien.com, Bonjour RATP ou votre appli de mobilité pour connaître vos conditions de déplacement.\n\nMotif : Panne de signalisation (Conséquence d'un incendie à Massy-Palaiseau)",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261224T113913"
+                },
+                {
+                    "id": "209bc1f3-4072-4aa7-9f97-b8fcc1cefc55",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER B : Châtelet <-> Aéroport CDG2 - Mitry - Claye 01/06-31/12",
+                    "message": "Période : en semaine à partir de 22h45.\n\nDates : du lundi 1er juin au jeudi 31 décembre\n\nLe trafic est interrompu entre Châtelet Les Halles et Aérop. C De Gaulle 2 et entre Châtelet Les Halles et Mitry - Claye.\n\nUn dispositif de bus de remplacement sera mis en place au départ du Gare du Nord.\n\nPour plus d'informations, consultez le site du RER B\n\nMotif : travaux sur le réseau ferroviaire.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261222T144420"
+                }
+            ]
+        },
+        "metro-ligne-12": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "12",
+                "label": "Métro 12",
+                "slug": "metro/ligne-12"
+            },
+            "disruptions": [
+                {
+                    "id": "160b1fe0-dd36-4aca-8d4b-ee7b221386ef",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 12 : Personnes sur les voies - Train stationne",
+                    "message": "Un train stationne à Mairie d'Issy vers Mairie d'Issy en raison de personnes sur les voies .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20261224T120408"
+                }
+            ]
+        },
+        "metro-ligne-7": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "7",
+                "label": "Métro 7",
+                "slug": "metro/ligne-7"
+            },
+            "disruptions": [
+                {
+                    "id": "347e9f6b-a1ea-4456-a6ac-fbd6962651ac",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 7 : Incident d'exploitation - Trafic perturbé",
+                    "message": "Le trafic est perturbé sur toute la ligne en raison d'un incident d'exploitation à Mairie d'Ivry .",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261224T115416"
+                }
+            ]
+        },
+        "metro-ligne-3": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "3",
+                "label": "Métro 3",
+                "slug": "metro/ligne-3"
+            },
+            "disruptions": [
+                {
+                    "id": "50f4170a-270b-4fdc-98e1-8fc2faf493d9",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 3 : Incident (intervention conducteur) - Train stationne",
+                    "message": "Un train stationne à Pont de Levallois – Bécon vers Gallieni en raison d'un incident nécessitant l’intervention du conducteur .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20261224T115608"
+                },
+                {
+                    "id": "5ee4253e-15cd-44d6-b39f-37e149a991aa",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 3 : Incident (intervention conducteur) - Train stationne",
+                    "message": "Un train stationne à Pont de Levallois – Bécon vers Gallieni en raison d'un incident nécessitant l’intervention du conducteur .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20261224T110408"
+                }
+            ]
+        },
+        "metro-ligne-5": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "5",
+                "label": "Métro 5",
+                "slug": "metro/ligne-5"
+            },
+            "disruptions": [
+                {
+                    "id": "636ee81c-f087-4f97-9a79-482f1d006a8e",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 5 : Objet bloquant la voie - Train stationne",
+                    "message": "Un train stationne à Bobigny – Pantin vers Bobigny - Pablo Picasso en raison d'un objet bloquant la voie .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20261224T105608"
+                }
+            ]
+        },
+        "rer-ligne-d": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "D",
+                "label": "RER D",
+                "slug": "rer/ligne-d"
+            },
+            "disruptions": [
+                {
+                    "id": "25082dff-d26a-4962-95f4-c5873b2451d1",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER D : adaptation de l’offre de transport - Vacances 2026.",
+                    "message": "RER D : adaptation de l’offre de transport.\n\nPendant les vacances scolaires du 21/12 au 31/12, l’offre de transport est adaptée sur votre RER D. Certains trains ne circulent pas.\n\nSur les axes Goussainville/Melun et Creil/Corbeil-Essonnes :\n\nPrévoir 1 train sur 2 du 25/12 au 27/12.\n\nPrévoir 2 trains sur 3 du 28/12 au 31/12.\n\nSur les axes Paris Gare de Lyon/Malesherbes, Juvisy/Malesherbes via Ris-Orangis et Corbeil-Essonnes/Melun :\n\nPrévoir 2 trains sur 3 du 21/12 au 31/12.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261222T103013"
+                },
+                {
+                    "id": "acd0c8b7-bfe8-4b1c-84da-0589ddcd9e1d",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER D : Creil <> Paris Nord du 07/12au 31/12, dès 23h10.",
+                    "message": "Période : en semaine à partir de 23h10 (sauf les jours fériés).\n\nDates : du lundi 07 décembre au jeudi 31 janvier.\n\nLe trafic est interrompu entre Creil et Paris Gare du Nord.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261223T102016"
+                },
+                {
+                    "id": "f9cfcf24-d956-4454-b213-9f51997869bd",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER D : Paris Lyon <> Melun / Corbeil-Essonnes 23-31/12.",
+                    "message": "Période : jusqu'à 2h30.\n\nDates : du mercredi 23 au au jeudi 31 décembre hors jours fériés.\n\nLe trafic est interrompu entre Paris Gare de Lyon et Melun et entre Paris Gare de Lyon et Corbeil-Essonnes.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261223T134206"
+                }
+            ]
+        },
+        "rer-ligne-a": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "A",
+                "label": "RER A",
+                "slug": "rer/ligne-a"
+            },
+            "disruptions": [
+                {
+                    "id": "ba25fab7-b9b8-4665-975e-a479e41b6677",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER A- Adaptation de l'offre de transport du 25/12/26 au 01/01/27",
+                    "message": "RER A : Adaptation de l’offre de transport\n\nPendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Des suppressions sont également à prévoir à la suite de difficultés liées à un manque de personnel.\n\nPour préparer votre trajet, rendez-vous chaque jour à 17h sur la rubrique \"Recherche Itinéraire\" de l'application Île-de-France Mobilités ou sur le site Transilien.com.\n\nAvant de vous rendre en gare, nous vous recommandons de consulter l’état du trafic et de vérifier l'horaire de votre train dans les prochains départs.",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261224T014119"
+                }
+            ]
+        },
+        "rer-ligne-e": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "E",
+                "label": "RER E",
+                "slug": "rer/ligne-e"
+            },
+            "disruptions": [
+                {
+                    "id": "c0749b37-d51d-417c-8b21-6b1e8bc20a1b",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER E : adaptation de l'offre de transport du 21/12 au 03/01",
+                    "message": "Pendant les vacances scolaires du 21 décembre au 3 janvier, l’offre de transport est adaptée sur votre RER E. Certains trains ne circulent pas.\n\nDu lundi au vendredi (hors jour férié) :\n\nAxe Nanterre La Folie - Chelles Gournay :\nEn journée : 1 train sur 2 entre 9h et 16h\n\nAxe Nanterre La Folie - Villiers :\nEn journée : 1 train sur 2 entre 9h et 16h\nEn soirée : derniers trains mission Villiers vers 22h\nLes missions Tournan assurent une desserte omnibus à partir de 23h pour desservir les gares des missions Villiers\n\nWE et jour férié :\n1 train sur 2 sur l’axe Nanterre La Folie - Villiers en continu\n\nPour la nuit de la Saint-Sylvestre :\n\n4 trains supplémentaires entre Nanterre La Folie et Tournan,\n4 trains supplémentaires au départ de Paris Est en direction de Meaux, desservant toutes les gares RER E entre Rosa Parks et Chelles Gournay\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261224T112012"
+                }
+            ]
+        },
+        "rer-ligne-c": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "C",
+                "label": "RER C",
+                "slug": "rer/ligne-c"
+            },
+            "disruptions": [
+                {
+                    "id": "dace2f12-3dc8-405a-adad-a62d42b6a765",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Adaptation de l’offre de transport",
+                    "message": "RER C : adaptation de l’offre de transport.\n\nPendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261212T063907"
+                }
+            ]
+        },
+        "tramway-ligne-t12": {
+            "line": {
+                "mode": "Tramway",
+                "shortName": "T12",
+                "label": "Tramway T12",
+                "slug": "tramway/ligne-t12"
+            },
+            "disruptions": [
+                {
+                    "id": "9d975c75-f49b-4057-95d2-6f9c250c5310",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ralenti - Ligne T12 : manque de personnel de conduite le jeudi 24 décembre 2026 à  06h00",
+                    "message": "En raison d'un manque de personnel de conduite, la ligne T12 est ralentie dans les deux sens de circulation. La reprise du trafic est estimée à 15h00.",
+                    "shortMessage": "",
+                    "lastUpdate": "20261224T060100"
+                },
+                {
+                    "id": "95bafab1-cc58-44d4-a172-33a45c3c0f2b",
+                    "severity": "INFORMATION",
+                    "cause": "INFORMATION",
+                    "title": "Trafic allégé - Décembre 2026",
+                    "message": "Chers Voyageurs,\n\nDu vendredi 25 au jeudi 31 décembre 2026 inclus, votre ligne passe en trafic réduit.\n\nVous pouvez consulter et télécharger les horaires au format PDF en cliquant ICI.\n\nÎle-de-France Mobilités et toute l'équipe du T12 vous souhaites de belles fêtes de fin d'année.",
+                    "shortMessage": "",
+                    "lastUpdate": "20261221T081140"
+                }
+            ]
+        },
+        "transilien-ligne-h": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "H",
+                "label": "Transilien H",
+                "slug": "transilien/ligne-h"
+            },
+            "disruptions": [
+                {
+                    "id": "226e3b02-ec4a-4f85-98c3-51e8eec94984",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "du 24 au 25/12 trafic interrompu entre Montsoult et Luzarches.",
+                    "message": "INFO TRAFIC LIGNE H\n\nPériode entre 21h00 et 5h30\n\nDates : Du 24 au 25 décembre\n\nLe trafic est interrompu du 24 au 25 décembre entre 21h00 et 05h30 entre Montsoult et Luzarches.\n\nItinéraire recommandé\n\nUn dispositif de bus de remplacement est mis en place entre Montsoult et Luzarches et desservira toutes les gares du parcours.\n\n-Montsoult <> Luzarches\n\nHoraires des derniers trains :\n\nLe 24 décembre\n\nParis <> Luzarches : 20h04\n\nLuzarches <> Paris : 21h06\n\nHoraires des premiers trains :\n\nLe 25 décembre\n\nParis <> Luzarches : 6h04\n\nLuzarches <> Paris : 6h06\n\nA noter :\n\nDans le sens vers Paris uniquement, comptez un temps de correspondance d'environ 20 min entre le bus et le train en gare de Montsoult.\n\nLes horaires du calculateur d'itinéraire tiennent compte des suppressions.\n\nMotif : difficultés liées à un manque de personnel.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261223T192517"
+                },
+                {
+                    "id": "d41bb658-0224-4979-aa2d-352c25c153d8",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne H : adaptation de l’offre de transport du 24/12 au 01/01",
+                    "message": "Pendant les vacances scolaires du 24 décembre 2026 au 1er janvier 2027, l’offre de transport est adaptée sur votre ligne H.\nCertains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique \"Recherche itinéraires\" (https://www.transilien.com/)",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261218T164704"
+                }
+            ]
+        },
+        "transilien-ligne-r": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "R",
+                "label": "Transilien R",
+                "slug": "transilien/ligne-r"
+            },
+            "disruptions": [
+                {
+                    "id": "5b65ac2b-2f09-488b-a5df-5de30b3b2d6a",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne R : Paris Lyon <> Montargis - Montereau interrompu 21-24/12",
+                    "message": "Période : en semaine dès 23h15.\n\nDates : du lundi 21 au jeudi 24 décembre.\n\nLe trafic est interrompu entre Paris Gare de Lyon et Montargis et entre Paris Gare de Lyon et Montereau via Moret Veneux les S.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261129T224940"
+                },
+                {
+                    "id": "9def268b-5459-42b5-b855-3bf8b17e3782",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne R : modification des horaires des trains décembre.",
+                    "message": "Période : Du lundi au dimanche.\n\nDates : du 1er au 31 décembre.\n\nLes horaires de départ, d'arrivée ou de passage en gare de certains trains de la ligne R peuvent être avancés et vos temps de trajet peuvent être impactés.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux de maintenance et de création du réseau",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261203T011742"
+                },
+                {
+                    "id": "1cdaaad0-72c6-4bbb-a9be-fa42927a8e23",
+                    "severity": "INFORMATION",
+                    "cause": "INFORMATION",
+                    "title": "TER BFC : Arrêt Champagne / Seine non desservi du 21 au 24/12.",
+                    "message": "Les trains TER BFC suivants ne marquent pas l’arrêt en gare de champagne :\n\n891004 : Passage en gare de Champagne / Seine à 08h03, arrivée en gare de Paris Gare de Lyon à 08h47.\n\n891003 : Départ de la gare de Paris Gare de Lyon à 18h13, passage en gare de Champagne / Seine à 19h30.\n\nMotif : Trains TER BFC retenus en atelier de maintenance.",
+                    "shortMessage": "",
+                    "lastUpdate": "20261223T181204"
+                }
+            ]
+        },
+        "transilien-ligne-j": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "J",
+                "label": "Transilien J",
+                "slug": "transilien/ligne-j"
+            },
+            "disruptions": [
+                {
+                    "id": "5ee43ae7-e127-4b26-a18c-bc2d7051037b",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne J: adaptation de l’offre de transport",
+                    "message": "Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre Ligne J sur les axes Paris/Mantes via Conflans, Gisors et Ermont. Certains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261217T192004"
+                },
+                {
+                    "id": "74a262a8-cc31-45c2-aa10-2ba3b3482df1",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne J : réduction de l’offre de transport",
+                    "message": "L’offre de transport de la ligne J est réduite en raison d’une capacité de maintenance des trains limitée.\n\nPour préparer votre trajet du lendemain, rendez-vous chaque jour à 17h sur la rubrique \"Recherche Itinéraire\" sur l'application île de France Mobilités ou sur le site Transilien.com.\n\nAvant de vous rendre en gare, nous vous recommandons de consulter l’état du trafic et vérifier l'horaire de votre train dans les prochains départs.\n\nPour en savoir plus et suivre les actions en cours, rendez-vous sur le blog de la Ligne J .\n\nMotif : capacité de maintenance des trains limitée.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261217T182204"
+                },
+                {
+                    "id": "be31eed5-c95d-46ce-a160-6f050ec30ad5",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "Ligne J : Issou Porcheville -> Mantes-la-Jolie 23/11-30/12",
+                    "message": "Période : en semaine, à partir de 21h00.\n\nDates : du lundi 23 novembre au mercredi 30 décembre, sauf le 25 décembre.\n\nLes deux derniers trains (21h46 et 22h21) au départ de Paris Saint-Lazare vers Mantes la Jolie via Conflans Sainte-Honorine sont rendus terminus en gare de Issou Porcheville.\n\nUn service de bus de remplacement est mis en place de Issou Porcheville vers Mantes la Jolie, avec desserte des gares intermédiaires.\n\nLe dernier train à circuler normalement :\n- Paris Saint-Lazare vers Mantes la Jolie via Conflans Sainte-Honorine : 21h16\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261221T104521"
+                }
+            ]
+        },
+        "transilien-ligne-p": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "P",
+                "label": "Transilien P",
+                "slug": "transilien/ligne-p"
+            },
+            "disruptions": [
+                {
+                    "id": "68232fc8-5fb3-4c5b-864b-c362f21bc2c5",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne P : Adaptation de l'offre de transport du 21/12 au 03/01.",
+                    "message": "Ligne P : adaptation de l’offre de transport\n\nPendant les vacances scolaires du 21/12 au 03/01, l’offre de transport est adaptée sur votre ligne P.\nCertains trains ne circulent pas, en journée, sur les axes Paris-Est - Meaux, Paris-Est - Château-Thierry et Paris-Est - La Ferté-Milon.\nLes trains circulent jusqu'à fin de soirée sur l'ensemble de la ligne P.\n\nDes modifications d'horaires et de dessertes sont également à prévoir uniquement en semaine, hors week-end et jours fériés :\n\nAu départ de Paris-Est : - Destination Château-Thierry : les trains ZECO, prévus à 23H01 et 00H01 desserviront toutes les gares de Chelles - Gournay jusqu'à Château-Thierry.\n- Destination Provins : le train XIBU, initialement prévu à 22H47 au départ de Paris-Est et en direction de Provins, partira à 23H30.\n- Destination Coulommiers : le train CITU, initialement prévu à 23H17 au départ de Paris-Est et en direction de Coulommiers, partira à 23H59.\nAu départ de Château-Thierry : - Destination Paris-Est : les trains PECO, prévus à 22H04 et 23H04 desserviront toutes les gares de Château-Thierry à Chelles - Gournay puis Paris-Est son terminus.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique recherche itinéraires, la veille à 17H.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261224T111909"
+                }
+            ]
+        },
+        "transilien-ligne-l": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "L",
+                "label": "Transilien L",
+                "slug": "transilien/ligne-l"
+            },
+            "disruptions": [
+                {
+                    "id": "7016b25f-1929-45fd-ba77-8e6e25ed851f",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne L : adaptation de l’offre de transport",
+                    "message": "Ligne L : adaptation de l’offre de transport\n\nPendant les vacances scolaires du 25/12/2026 au 01/01/2027 l’offre de transport est adaptée sur votre Ligne L. Certains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261223T131905"
+                }
+            ]
+        },
+        "transilien-ligne-k": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "K",
+                "label": "Transilien K",
+                "slug": "transilien/ligne-k"
+            },
+            "disruptions": [
+                {
+                    "id": "aeca5602-abe5-47ce-a70d-d220a686f583",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne K:du 21/12 au 03/01 fréquence,desserte et horaires modifiés",
+                    "message": "En semaine et week-end de 05h00 à 8h35 et de 19h15 à fin de service\n\nDates : du 21/12 au 03/01\n\nDu lundi 21/12 au dimanche 03/01 uniquement, la fréquence, la desserte les horaires des trains sont modifiés entre 05h00 et 08h35 et entre 19h15 jusqu'à la fin de service. Report sur le RER B à Mitry-Claye.\n\nCertains trains sont origine/terminus Mitry-Claye.\n\nPour les voyageurs souhaitant se rendre à Paris Nord, veuillez vous reporter sur la ligne B du RER en gare de Mitry-Claye.\n\nEn semaine du 21 au 24 décembre et du 28 au 31 décembre\n\nLe 1er train départ de Crépy à 05h06 circulera jusqu'à Paris Nord sans desservir la gare d'Aulnay-sous-Bois. Arrivée à Paris Nord à 06h13.\n\nLe dernier train départ de Paris Nord partira à 20h12 pour arriver à Crépy à 21h03. Il desservira bien la gare d'Aulnay-sous-Bois.\n\nLes horaires du calculateur d'itinéraire tiennent compte des modifications.\n\nMotif : mouvement social local",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261222T193911"
+                }
+            ]
+        },
+        "tramway-ligne-t4": {
+            "line": {
+                "mode": "Tramway",
+                "shortName": "T4",
+                "label": "Tramway T4",
+                "slug": "tramway/ligne-t4"
+            },
+            "disruptions": [
+                {
+                    "id": "376e400a-5014-4d25-be62-b99b6f4305fb",
+                    "severity": "INFORMATION",
+                    "cause": "INFORMATION",
+                    "title": "Tramway T4 - Ecrans d'information voyageurs hors service en gare de Bondy.",
+                    "message": "Les écrans d'information voyageurs sont indisponibles en gare de Bondy, sur la ligne T4.\n\nNous vous invitions à consulter l'application Ile-de-France Mobilités pour connaître les horaires de passage de vos tramways.\n\nVeuillez nous excuser pour la gêne occasionnée.",
+                    "shortMessage": "",
+                    "lastUpdate": "20261020T164847"
+                },
+                {
+                    "id": "b4e2258f-6295-4fa2-8404-f628963698f4",
+                    "severity": "INFORMATION",
+                    "cause": "INFORMATION",
+                    "title": "Tramway T4: Trafic allégé sur l'ensemble de la ligne.",
+                    "message": "Tramway T4: Trafic allégé sur l'ensemble de la ligne.\n\nDu lundi 21 au vendredi 27 décembre 2026 inclus, en raison des vacances scolaires votre ligne passe en trafic réduit.\n\nDe 4h00 à 6h00 : prévoir un tram toutes les 15 minutes.\n\nDe 6h00 à 22h00 : prévoir un tram toutes les 9 minutes 30.\n\nDe 22h00 à 1h00 : prévoir un tram toutes les 15 minutes.\n\nToutes l'équipe du T4, vous souhaites de bonnes fêtes de fin d'année.",
+                    "shortMessage": "",
+                    "lastUpdate": "20261218T122814"
+                }
+            ]
+        },
+        "tramway-ligne-t11": {
+            "line": {
+                "mode": "Tramway",
+                "shortName": "T11",
+                "label": "Tramway T11",
+                "slug": "tramway/ligne-t11"
+            },
+            "disruptions": [
+                {
+                    "id": "4cba4913-c748-4b70-9220-ff336435dbe3",
+                    "severity": "INFORMATION",
+                    "cause": "INFORMATION",
+                    "title": "Tramway T11: Trafic allégé sur l'ensemble de la ligne.",
+                    "message": "Tramway T11: Trafic allégé sur l'ensemble de la ligne.\n\nDu lundi 21 au vendredi 27 décembre 2026 inclus, en raison des vacances scolaires votre ligne passe en trafic réduit.\n\nDe 4h00 à 6h00 : prévoir un tram toutes les 15 minutes.\n\nDe 6h00 à 22h00 : prévoir un tram toutes les 9 minutes 30.\n\nDe 22h00 à 1h00 : prévoir un tram toutes les 15 minutes.\n\nToutes l'équipe du T11, vous souhaites de bonnes fêtes de fin d'année.",
+                    "shortMessage": "",
+                    "lastUpdate": "20261218T123440"
+                }
+            ]
+        },
+        "tramway-ligne-t13": {
+            "line": {
+                "mode": "Tramway",
+                "shortName": "T13",
+                "label": "Tramway T13",
+                "slug": "tramway/ligne-t13"
+            },
+            "disruptions": [
+                {
+                    "id": "59945a93-4802-44c9-928e-d04d69e2ef00",
+                    "severity": "INFORMATION",
+                    "cause": "INFORMATION",
+                    "title": "Trafic allégé - Décembre 2026",
+                    "message": "Chers Voyageurs,\n\nDu vendredi 25 au jeudi 31 décembre 2026 inclus, votre ligne passe en trafic réduit.\n\nVous pouvez consulter et télécharger les horaires au format PDF en cliquant ICI.\n\nÎle-de-France Mobilités et toute l'équipe du T13 vous souhaites de belles fêtes de fin d'année.",
+                    "shortMessage": "",
+                    "lastUpdate": "20261222T133819"
+                }
+            ]
+        }
+    }
+}
