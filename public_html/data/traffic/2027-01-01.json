@@ -1,0 +1,694 @@
+{
+    "generated_at": "2027-01-01T12:02:14+00:00",
+    "date": "2027-01-01",
+    "article_slug": "2027-01-01-bulletin-weekend",
+    "article_url": "/info-trafic/2027-01-01-bulletin-weekend/",
+    "total_disruptions": 43,
+    "stats_total": {
+        "bloquante": 3,
+        "perturbee": 38,
+        "information": 2,
+        "total": 43
+    },
+    "stats_by_mode": {
+        "metro": {
+            "bloquante": 1,
+            "perturbee": 7,
+            "information": 0,
+            "total": 8
+        },
+        "rer": {
+            "bloquante": 0,
+            "perturbee": 13,
+            "information": 0,
+            "total": 13
+        },
+        "tramway": {
+            "bloquante": 2,
+            "perturbee": 2,
+            "information": 2,
+            "total": 6
+        },
+        "transilien": {
+            "bloquante": 0,
+            "perturbee": 16,
+            "information": 0,
+            "total": 16
+        },
+        "bus": {
+            "bloquante": 0,
+            "perturbee": 0,
+            "information": 0,
+            "total": 0
+        }
+    },
+    "lines": {
+        "metro-ligne-8": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "8",
+                "label": "Métro 8",
+                "slug": "metro/ligne-8"
+            },
+            "disruptions": [
+                {
+                    "id": "8b4afb19-69a1-4b52-98b7-6f4147287957",
+                    "severity": "BLOQUANTE",
+                    "cause": "TRAVAUX",
+                    "title": "Métro 8 : Travaux de rénovation - Arrêt non desservi",
+                    "message": "Jusqu'au 22 avril 2027 inclus, l'arrêt n'est pas desservi à République en raison de travaux de rénovation",
+                    "shortMessage": "Arrêt non desservi",
+                    "lastUpdate": "20261207T175020"
+                }
+            ]
+        },
+        "tramway-t14": {
+            "line": {
+                "mode": "Tramway",
+                "shortName": "T14",
+                "label": "Tramway T14",
+                "slug": "tramway-t14"
+            },
+            "disruptions": [
+                {
+                    "id": "18ceff7c-0440-4f23-89c7-7d0906f7c0b7",
+                    "severity": "BLOQUANTE",
+                    "cause": "PERTURBATION",
+                    "title": "Tramway T14 : Trafic interrompu sur toute la ligne du le 1er Janvier 2027 de 12h00 jusqu'à fin de service",
+                    "message": "Tramway T14 : Trafic interrompu sur toute la ligne du le 1er Janvier 2027 de 12h00 jusqu'à fin de service (Des bus de substitutions seront à votre disposition)\n\nMotif : Tempête Eric",
+                    "shortMessage": "",
+                    "lastUpdate": "20261230T153355"
+                }
+            ]
+        },
+        "tramway-ligne-t11": {
+            "line": {
+                "mode": "Tramway",
+                "shortName": "T11",
+                "label": "Tramway T11",
+                "slug": "tramway/ligne-t11"
+            },
+            "disruptions": [
+                {
+                    "id": "dad94860-e09c-4984-9282-123142942be8",
+                    "severity": "BLOQUANTE",
+                    "cause": "PERTURBATION",
+                    "title": "Tramway T11 : Trafic interrompu sur toute la ligne à partir de 16h jusqu'à 20h",
+                    "message": "Le trafic est interrompu sur toute la ligne T11 à partir de 16h00 jusqu'à 20h00.\n\nLes résultats du calculateur d'itinéraire tiennent compte de cette perturbation.\n\nMotif : Tempête Eric",
+                    "shortMessage": "",
+                    "lastUpdate": "20270101T122230"
+                }
+            ]
+        },
+        "metro-ligne-7bis": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "7B",
+                "label": "Métro 7B",
+                "slug": "metro/ligne-7bis"
+            },
+            "disruptions": [
+                {
+                    "id": "443ffc07-23dd-4325-a1c9-1aa7ac1679e3",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 7B : Incident technique sur un train - Reprise progressive / trafic reste très perturbé",
+                    "message": "Le trafic reprend mais reste très perturbé sur toute la ligne en répercussion d'un incident technique sur un train à Bolivar .",
+                    "shortMessage": "Reprise progressive / trafic reste très perturbé",
+                    "lastUpdate": "20270101T124218"
+                },
+                {
+                    "id": "502bc350-224b-482f-9a74-3d94f6df592b",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 7B : Incident technique sur un train - Train stationne",
+                    "message": "Un train stationne à Bolivar vers Pré-Saint-Gervais en raison d'un incident technique sur un train .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20270101T120209"
+                }
+            ]
+        },
+        "metro-ligne-9": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "9",
+                "label": "Métro 9",
+                "slug": "metro/ligne-9"
+            },
+            "disruptions": [
+                {
+                    "id": "4c78783c-ad9b-4bcc-86da-546fe1d925ee",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 9 : Ajustement de l'intervalle entre les trains - Trains stationnent",
+                    "message": "Des trains stationnent entre Pont de Sèvres et Trocadéro en raison d'un ajustement de l'intervalle entre les trains .",
+                    "shortMessage": "Trains stationnent",
+                    "lastUpdate": "20270101T124209"
+                },
+                {
+                    "id": "9cd93d70-79ac-40f3-97e7-bc2409356365",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 9 : Ajustement de l'intervalle entre les trains - Trains stationnent",
+                    "message": "Des trains stationnent entre Trocadéro et Oberkampf en raison d'un ajustement de l'intervalle entre les trains .",
+                    "shortMessage": "Trains stationnent",
+                    "lastUpdate": "20270101T120809"
+                }
+            ]
+        },
+        "metro-ligne-7": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "7",
+                "label": "Métro 7",
+                "slug": "metro/ligne-7"
+            },
+            "disruptions": [
+                {
+                    "id": "4d64a725-e9d5-49bc-8e61-1ff83746b90f",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 7 : Actionnement d'un signal d'alarme - Train stationne",
+                    "message": "Un train stationne à Porte de Choisy vers La Courneuve - 8 Mai 1945 en raison de l'actionnement d'un signal d'alarme .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20270101T122209"
+                }
+            ]
+        },
+        "metro-ligne-13": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "13",
+                "label": "Métro 13",
+                "slug": "metro/ligne-13"
+            },
+            "disruptions": [
+                {
+                    "id": "80de5ec5-2357-4e97-b922-d16e14fe43d2",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 13 : Incident technique - Train stationne",
+                    "message": "Un train stationne à Asnières - Gennevilliers - Les Courtilles vers Châtillon - Montrouge en raison d'un incident technique .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20270101T123409"
+                }
+            ]
+        },
+        "metro-ligne-4": {
+            "line": {
+                "mode": "Metro",
+                "shortName": "4",
+                "label": "Métro 4",
+                "slug": "metro/ligne-4"
+            },
+            "disruptions": [
+                {
+                    "id": "9618ecdf-c702-420f-8f9a-b8e34bca8c21",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Métro 4 : Actionnement d'un signal d'alarme - Train stationne",
+                    "message": "Un train stationne à Montparnasse Bienvenue vers Porte de Clignancourt en raison de l'actionnement d'un signal d'alarme .",
+                    "shortMessage": "Train stationne",
+                    "lastUpdate": "20270101T122408"
+                }
+            ]
+        },
+        "rer-ligne-c": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "C",
+                "label": "RER C",
+                "slug": "rer/ligne-c"
+            },
+            "disruptions": [
+                {
+                    "id": "19817cc1-532a-44d6-ab8f-cc8ce25dca3f",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RERC:entre St-Martin d'Étamp.- Paris Auster. 01-03-10-17-24-31/01",
+                    "message": "Période : les soirées.\n\nDates : le vendredi 1er janvier et les dimanches 3,10,17, 24 et 31 janvier.\n\nLe trafic est interrompu entre Saint-Martin d'Étampes et Paris Austerlitz:\n\n- Dernier départ de Saint-Martin d'Etampes à 21h41\n- Dernier départ de Paris Austerlitz à 22h45\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261029T100348"
+                },
+                {
+                    "id": "5389b98c-8f41-4c75-9004-4384cf9de6f9",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER C: entre Dourdan et Paris Austerlitz les 01-03-10-17-24-31/01",
+                    "message": "Période : les soirées.\n\nDates : le vendredi 1er janvier et les dimanches 3, 10, 17, 24 et 31 janvier.\n\nLe trafic est interrompu entre Dourdan et Paris Austerlitz:\n- Dernier départ de Dourdan à 21h07\n- Dernier départ de Paris Austerlitz à 22h15\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.\n\nMotif : travaux sur le réseau ferré.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261029T101245"
+                },
+                {
+                    "id": "860c4f60-4ea2-4a1e-bb96-f2cdf5dd1a4f",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Alerte météo - Tempête Éric le 1er janvier",
+                    "message": "Date : vendredi 1er janvier\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de suspendre préventivement les circulations ferroviaires sur les lignes empruntées par le RER C et de limiter la vitesse des trains afin de garantir la sécurité des voyageurs et des personnels.\n\nAxe Musée d'Orsay - Dourdan\n\nLe trafic est interrompu à partir de 09h00 et jusqu'à la fin de service. Derniers trains à desservir la branche Dourdan :\n\nTrain DEBO départ 07h38 de Musée-d'Orsay\nTrain ORET départ 07h37 de Dourdan\nAxe Musée d'Orsay - Étampes\n\nLes gares d'Étréchy, Chamarande, Lardy, Bouray et Marolles-en-Hurepoix ne sont pas desservies à partir de 09h00 et jusqu'à 21h00. La vitesse des trains est également limitée entre Brétigny et Étampes. Derniers trains à circuler normalement :\n\nTrain ELBA départ 06h08 de Musée-d'Orsay\nTrain ORET départ 08h11 de St-Martin-d'Étampes\n\nLe trafic reprendra sur l'axe Étampes avec les trains suivants :\n\nTrain ELBA départ 22h38 de Musée-d'Orsay\nTrain ORET départ 21h41 de St-Martin-d'Étampes\n\nDans la mesure du possible nous nous vous recommandons de différer vos déplacements.\n\nDès que les conditions météorologiques le permettront et à l’issue des vérifications de sécurité, les circulations pourront reprendre progressivement.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Éric).",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261231T151108"
+                },
+                {
+                    "id": "dace2f12-3dc8-405a-adad-a62d42b6a765",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Adaptation de l’offre de transport",
+                    "message": "RER C : adaptation de l’offre de transport.\n\nPendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261212T063907"
+                }
+            ]
+        },
+        "rer-ligne-a": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "A",
+                "label": "RER A",
+                "slug": "rer/ligne-a"
+            },
+            "disruptions": [
+                {
+                    "id": "3bf3f974-039c-4715-891e-b318950ab585",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER A- Adaptation de l'offre de transport du 25/12/26 au 01/01/27",
+                    "message": "RER A : Adaptation de l’offre de transport\n\nPendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Des suppressions sont également à prévoir à la suite de difficultés liées à un manque de personnel.\n\nPour préparer votre trajet, rendez-vous chaque jour à 17h sur la rubrique \"Recherche Itinéraire\" de l'application Île-de-France Mobilités ou sur le site Transilien.com.\n\nAvant de vous rendre en gare, nous vous recommandons de consulter l’état du trafic et de vérifier l'horaire de votre train dans les prochains départs.",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261227T072713"
+                },
+                {
+                    "id": "83c13cf8-5338-4aa4-a1e3-30f69dcdcab7",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Alerte météo - Tempête Eric le 1er janvier",
+                    "message": "Vendredi 1er janvier\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de limiter la vitesse des trains sur les lignes empruntées par le RER A afin de garantir la sécurité des voyageurs et des personnels.\n\nDans la mesure du possible nous nous vous recommandons de différer vos déplacements.\n\nDès que les conditions météorologiques le permettront et à l’issue des vérifications de sécurité, les circulations pourront reprendre progressivement.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Eric).",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261231T122911"
+                }
+            ]
+        },
+        "rer-ligne-e": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "E",
+                "label": "RER E",
+                "slug": "rer/ligne-e"
+            },
+            "disruptions": [
+                {
+                    "id": "7047277a-127f-4030-a162-cb02222b9f67",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER E : Nanterre-La-Folie <-> Tournan trafic ralenti",
+                    "message": "Le trafic est ralenti entre Nanterre-La-Folie et Tournan dans les 2 sens.\n\nSuite au passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de limiter la vitesse des trains entre Villiers-sur-Marne et Tournan, afin de garantir la sécurité des voyageurs et des personnels.\n\nPour plus d'informations sur cette perturbation, consultez le fil X du RER E.\n\nMotif : Conditions météorologiques (tempête Eric).",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20270101T120109"
+                },
+                {
+                    "id": "c0749b37-d51d-417c-8b21-6b1e8bc20a1b",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER E : adaptation de l'offre de transport du 21/12 au 03/01",
+                    "message": "Pendant les vacances scolaires du 21 décembre au 3 janvier, l’offre de transport est adaptée sur votre RER E. Certains trains ne circulent pas.\n\nDu lundi au vendredi (hors jour férié) :\n\nAxe Nanterre La Folie - Chelles Gournay :\nEn journée : 1 train sur 2 entre 9h et 16h\n\nAxe Nanterre La Folie - Villiers :\nEn journée : 1 train sur 2 entre 9h et 16h\nEn soirée : derniers trains mission Villiers vers 22h\nLes missions Tournan assurent une desserte omnibus à partir de 23h pour desservir les gares des missions Villiers\n\nWE et jour férié :\n1 train sur 2 sur l’axe Nanterre La Folie - Villiers en continu\n\nPour la nuit de la Saint-Sylvestre :\n\n4 trains supplémentaires entre Nanterre La Folie et Tournan,\n4 trains supplémentaires au départ de Paris Est en direction de Meaux, desservant toutes les gares RER E entre Rosa Parks et Chelles Gournay\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261224T112012"
+                },
+                {
+                    "id": "fc47f924-293d-4856-aa4a-5eeb9f41ed22",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Alerte météo - Tempête Eric le 1er janvier 2027",
+                    "message": "Date : vendredi 1er janvier 2027\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé d'interrompre la circulation des trains entre Villiers-sur-Marne et Tournan à partir de 16h et de limiter la vitesse des trains sur les autres axes, afin de garantir la sécurité des voyageurs et des personnels.\n\nDans la mesure du possible nous nous vous recommandons de différer vos déplacements.\n\nDès que les conditions météorologiques le permettront et à l’issue des vérifications de sécurité, les circulations pourront reprendre à vitesse normale.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (tempête Eric).",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20270101T110906"
+                }
+            ]
+        },
+        "rer-ligne-b": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "B",
+                "label": "RER B",
+                "slug": "rer/ligne-b"
+            },
+            "disruptions": [
+                {
+                    "id": "713080e4-9b40-4598-877c-c3c554d13450",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER B: Interruption Antony <> Le Guichet",
+                    "message": "Trafic interrompu entre Antony et Le Guichet jusqu'à nouvel ordre et perturbé sur le reste de la ligne.\n\nUn incendie à Massy Palaiseau a endommagé des installations électriques indispensables à la circulation des trains.\n\nSi possible, merci de limiter vos déplacements\n\nLes équipes travaillent pour un retour à la normale dans les meilleurs délais.\n\nDes bus de remplacement sont mis en place entre :\n\n- La Croix de Berny <> Massy-Palaiseau\n- Massy-Palaiseau <> Le Guichet\n\nConsultez Île-de-France Mobilités, Transilien.com, Bonjour RATP ou votre appli de mobilité pour connaître vos conditions de déplacement.\n\nMotif : Panne de signalisation (Conséquence d'un incendie à Massy-Palaiseau)",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261231T082014"
+                }
+            ]
+        },
+        "rer-ligne-d": {
+            "line": {
+                "mode": "RapidTransit",
+                "shortName": "D",
+                "label": "RER D",
+                "slug": "rer/ligne-d"
+            },
+            "disruptions": [
+                {
+                    "id": "8823305c-5032-40af-9932-a77795e78b6e",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne D - Alerte météo : tempête Eric le 1er janvier",
+                    "message": "Alerte météo : tempête Eric\n\nDate : vendredi 1er janvier\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de suspendre préventivement les circulations ferroviaires sur les lignes empruntées par la ligne D afin de garantir la sécurité des voyageurs et des personnels.\n\nAucun train ne circule à partir de 09h00 jusqu’à 21h00 sur les axes suivants :\n\nEntre Juvisy et Malesherbes via Ris-Orangis\n\nEntre Juvisy et Melun via Ris-Orangis\n\nDans la mesure du possible nous vous recommandons de différer vos déplacements.\n\nDès que les conditions météorologiques le permettront et à l’issue des vérifications de sécurité, les circulations pourront reprendre progressivement.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Eric).",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261231T204222"
+                },
+                {
+                    "id": "acd0c8b7-bfe8-4b1c-84da-0589ddcd9e1d",
+                    "severity": "PERTURBEE",
+                    "cause": "TRAVAUX",
+                    "title": "RER D : Creil <> Paris Nord du 07/12au 31/12, dès 23h10.",
+                    "message": "Période : en semaine à partir de 23h10 (sauf les jours fériés).\n\nDates : du lundi 07 décembre au jeudi 31 janvier.\n\nLe trafic est interrompu entre Creil et Paris Gare du Nord.\n\nUn service de bus de remplacement est mis en place, avec desserte des gares intermédiaires.\n\nLes horaires du calculateur d'itinéraire tiennent compte des travaux.",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261223T102016"
+                },
+                {
+                    "id": "ff982254-5727-4513-b94b-e13f94ddb179",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "RER D : adaptation de l’offre de transport - Vacances 2026.",
+                    "message": "RER D : adaptation de l’offre de transport.\n\nPendant les vacances scolaires du 21/12 au 31/12, l’offre de transport est adaptée sur votre RER D. Certains trains ne circulent pas.\n\nSur les axes Goussainville/Melun et Creil/Corbeil-Essonnes :\n\nPrévoir 1 train sur 2 du 25/12 au 27/12.\n\nPrévoir 2 trains sur 3 le 24/12 et du 28/12 au 31/12.\n\nSur les axes Paris Gare de Lyon/Malesherbes, Juvisy/Malesherbes via Ris-Orangis et Corbeil-Essonnes/Melun :\n\nPrévoir 2 trains sur 3 du 21/12 au 31/12.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261224T143818"
+                }
+            ]
+        },
+        "tramway-ligne-t1": {
+            "line": {
+                "mode": "Tramway",
+                "shortName": "T1",
+                "label": "Tramway T1",
+                "slug": "tramway/ligne-t1"
+            },
+            "disruptions": [
+                {
+                    "id": "0c67d205-ee25-4c49-9753-cbd3a5de89d8",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Tramway T1 : Malaise voyageur - Stationnement prolongé",
+                    "message": "Le stationnement est prolongé sur toute la ligne en raison d'un malaise voyageur à Marché de Saint-Denis .",
+                    "shortMessage": "Stationnement prolongé",
+                    "lastUpdate": "20270101T123009"
+                }
+            ]
+        },
+        "tramway-ligne-t13": {
+            "line": {
+                "mode": "Tramway",
+                "shortName": "T13",
+                "label": "Tramway T13",
+                "slug": "tramway/ligne-t13"
+            },
+            "disruptions": [
+                {
+                    "id": "3e9a0191-f5ed-4f1a-9409-63ce265a5d08",
+                    "severity": "PERTURBEE",
+                    "cause": "INFORMATION",
+                    "title": "Tempête Eric : Impact sur votre ligne ",
+                    "message": "Chers Voyageurs,\n\nEn raison du passage de la tempête Éric sur l'Ile-de-France, la circulation sera perturbée ou interrompue sur plusieurs lignes en Ile de France le vendredi 1er janvier.\n\nLa circulation sur votre ligne T13 sera normale jusqu'à 13h30 ce vendredi.\n\nLa ligne T13 sera ensuite interrompue à partir de 13h30 jusqu'à fin de service.\n\nLe dernier départ de St-Cyr en direction de St-Germain-en-Laye aura lieu à 13h00 (arrivée 13h32).Le dernier départ de St-Germain-en-Laye en direction de St-Cyr aura lieu à 13h40 (arrivée 14h12).Le dernier départ de St-Germain-en-Laye limité à Portes-de-St-Cyr aura lieu à 14h00 (arrivée 14h29).\n\nLa reprise des circulations est prévue le samedi 2 janvier au matin, après vérifications de sécurité sur les infrastructures.\n\nNous invitons les voyageurs à anticiper leur déplacement le matin du 1er janvier ou à le reporter au samedi 2 janvier.\n\nVous pouvez également vous reporter sur les lignes régulières 6301 et 6302 entre St-Germain-en-Laye, Lisière Pereire et Fourqueux-Bel Air. Compte-tenu des conditions météo, aucun service de remplacement ne pourra être mis en place sur le reste de la ligne T13.\n\nNous vous remercions de votre compréhension.",
+                    "shortMessage": "",
+                    "lastUpdate": "20261231T144544"
+                }
+            ]
+        },
+        "transilien-ligne-j": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "J",
+                "label": "Transilien J",
+                "slug": "transilien/ligne-j"
+            },
+            "disruptions": [
+                {
+                    "id": "2f7552dd-8baf-4792-bed3-857dea5fcf43",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Alerte météo : tempête Eric le 1er janvier",
+                    "message": "vendredi 1er janvier\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de suspendre préventivement les circulations ferroviaires sur les lignes empruntées par la ligne J et de limiter la vitesse des trains afin de garantir la sécurité des voyageurs et des personnels.\n\nAucune circulation du premier au dernier train pour les axes suivants:\n\nParis Saint Lazare - Gisors\n\nParis Saint Lazare - Vernon\n\nAucun train en circulation de midi au dernier train pour les axes suivants:\n\nParis Saint Lazare - Boissy L'Aillerie\nPoissy- Les Mureaux\n\nDans la mesure du possible nous nous vous recommandons de différer vos déplacements.\n\nDès que les conditions météorologiques le permettront et à l’issue des vérifications de sécurité, les circulations pourront reprendre progressivement.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Eric).",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261231T150507"
+                },
+                {
+                    "id": "5ee43ae7-e127-4b26-a18c-bc2d7051037b",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne J: adaptation de l’offre de transport",
+                    "message": "Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre Ligne J sur les axes Paris/Mantes via Conflans, Gisors et Ermont. Certains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261217T192004"
+                },
+                {
+                    "id": "7cd35f05-5fc1-409f-ab77-d874b3e0bc8c",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne J : réduction de l’offre de transport",
+                    "message": "L’offre de transport de la ligne J est réduite en raison d’une capacité de maintenance des trains limitée.\n\nPour préparer votre trajet du lendemain, rendez-vous chaque jour à 17h sur la rubrique \"Recherche Itinéraire\" sur l'application île de France Mobilités ou sur le site Transilien.com.\n\nAvant de vous rendre en gare, nous vous recommandons de consulter l’état du trafic et vérifier l'horaire de votre train dans les prochains départs.\n\nPour en savoir plus et suivre les actions en cours, rendez-vous sur le blog de la Ligne J .\n\nMotif : capacité de maintenance des trains limitée.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261228T131420"
+                }
+            ]
+        },
+        "transilien-ligne-u": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "U",
+                "label": "Transilien U",
+                "slug": "transilien/ligne-u"
+            },
+            "disruptions": [
+                {
+                    "id": "417d3bc4-e689-4772-bf98-2c387a7e4ad4",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne U : Alerte météo - Tempête Eric interruption le 1er janvier",
+                    "message": "Période : toute la journée.\n\nDate : vendredi 1er janvier 2027.\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de suspendre préventivement les circulations ferroviaires sur la ligne U afin de garantir la sécurité des voyageurs et des personnels.\n\nDans la mesure du possible nous nous vous recommandons de différer vos déplacements.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Eric).",
+                    "shortMessage": "Arrêt(s) non desservi(s)",
+                    "lastUpdate": "20261230T162115"
+                }
+            ]
+        },
+        "transilien-ligne-l": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "L",
+                "label": "Transilien L",
+                "slug": "transilien/ligne-l"
+            },
+            "disruptions": [
+                {
+                    "id": "58f67fb8-052a-4ab6-9f50-e963278ee2b1",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne L : Mouvement social local lundi 4 janvier 2027",
+                    "message": "Ligne L : Mouvement social local lundi 4 janvier 2027\n\nTrafic perturbé sur la ligne L lundi 4 janvier 2027\n\nNous vous recommandons de limiter vos déplacements.\n\nPour préparer votre trajet, rendez-vous la veille à 17h sur le calculateur d’itinéraires.\n\nNous vous conseillons vivement de vérifier les horaires avant de vous rendre en gare.\n\nMotif : Mouvement social local",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20270101T115812"
+                },
+                {
+                    "id": "ae778b35-b508-4b78-ad9f-16becf078e45",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Alerte météo : tempête Eric le 1er janvier",
+                    "message": "Alerte météo : tempête Eric le 1er janvier\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de suspendre préventivement les circulations ferroviaires sur les lignes empruntées par la ligne L et de limiter la vitesse des trains afin de garantir la sécurité des voyageurs et des personnels.\n\nAxe Gare St Lazare <> St Nom la Bretèche : le trafic sera interrompu de 12h jusqu'au dernier train entre St Cloud et St Nom La Bretèche.\n\nLes derniers trains circulant normalement :\n\n- Gare st Lazare 11h17 > St Nom La Bretèche 11h57\n\n- St Nom la Bretèche 11h19 > Gare St Lazare 11h59\n\nLa circulation reprendra le 2 janvier avec les 1ers trains. (05h59 au départ de Gare St Lazare et 04h53 au départ de St Nom la Bretèche)\n\nDans la mesure du possible nous nous vous recommandons de différer vos déplacements.\n\nDès que les conditions météorologiques le permettront et à l’issue des vérifications de sécurité, les circulations pourront reprendre progressivement.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Eric).",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20270101T121813"
+                },
+                {
+                    "id": "cc7646eb-9dd1-4c12-91d5-2e8334bc7af0",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne L : adaptation de l’offre de transport",
+                    "message": "Ligne L : adaptation de l’offre de transport\n\nPendant les vacances scolaires du 25/12/2026 au 01/01/2027 l’offre de transport est adaptée sur votre Ligne L. Certains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique Recherche itinéraires",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20270101T115711"
+                }
+            ]
+        },
+        "transilien-ligne-p": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "P",
+                "label": "Transilien P",
+                "slug": "transilien/ligne-p"
+            },
+            "disruptions": [
+                {
+                    "id": "68232fc8-5fb3-4c5b-864b-c362f21bc2c5",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne P : Adaptation de l'offre de transport du 21/12 au 03/01.",
+                    "message": "Ligne P : adaptation de l’offre de transport\n\nPendant les vacances scolaires du 21/12 au 03/01, l’offre de transport est adaptée sur votre ligne P.\nCertains trains ne circulent pas, en journée, sur les axes Paris-Est - Meaux, Paris-Est - Château-Thierry et Paris-Est - La Ferté-Milon.\nLes trains circulent jusqu'à fin de soirée sur l'ensemble de la ligne P.\n\nDes modifications d'horaires et de dessertes sont également à prévoir uniquement en semaine, hors week-end et jours fériés :\n\nAu départ de Paris-Est : - Destination Château-Thierry : les trains ZECO, prévus à 23H01 et 00H01 desserviront toutes les gares de Chelles - Gournay jusqu'à Château-Thierry.\n- Destination Provins : le train XIBU, initialement prévu à 22H47 au départ de Paris-Est et en direction de Provins, partira à 23H30.\n- Destination Coulommiers : le train CITU, initialement prévu à 23H17 au départ de Paris-Est et en direction de Coulommiers, partira à 23H59.\nAu départ de Château-Thierry : - Destination Paris-Est : les trains PECO, prévus à 22H04 et 23H04 desserviront toutes les gares de Château-Thierry à Chelles - Gournay puis Paris-Est son terminus.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique recherche itinéraires, la veille à 17H.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261224T111909"
+                },
+                {
+                    "id": "9bb0ef34-ab48-45e1-9c7a-f785f9bd3ed4",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Alerte météo -Tempête Eric le 1er janvier",
+                    "message": "En prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de suspendre préventivement les circulations ferroviaires sur certains axes de la ligne P et/ou de limiter la vitesse des trains afin de garantir la sécurité des voyageurs et des personnels.\n\nAxe Meaux – La Ferté-Milon : Arrêt des circulations à partir de 12 h et jusqu’à la fin de service.\n\nAxe Meaux – Château-Thierry : Arrêt des circulations à partir de 16h et jusqu’à la fin de service.\n\nAxe Paris-Est – Coulommiers : Arrêt des circulations à partir de 9 h et jusqu’à la fin de service.\n\nAxe Paris-Est – Provins : Arrêt des circulations à partir de 12 h et jusqu’à la fin de service.\n\nDes limitations de vitesse à 70 km/h sont également à prévoir à partir de 12 h entre Vaires-Torcy et Château-Thierry.\n\nDans la mesure du possible nous nous vous recommandons de différer vos déplacements.\n\nDès que les conditions météorologiques le permettront et à l’issue des vérifications de sécurité, les circulations pourront reprendre progressivement.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Eric).",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20270101T121310"
+                },
+                {
+                    "id": "d51db77e-ce0e-46ea-a6d5-4876d75a81cd",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne P : conditions météorologiques / Tempête Eric.",
+                    "message": "Le trafic est ralenti entre Meaux et Paris Est et entre Meaux et Château-Thierry dans les 2 sens.\n\nPour plus d'informations sur cette perturbation, consultez le fil X de la ligne P.\n\nMotif : conditions météorologiques / Tempête Eric.",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20270101T120406"
+                }
+            ]
+        },
+        "transilien-ligne-r": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "R",
+                "label": "Transilien R",
+                "slug": "transilien/ligne-r"
+            },
+            "disruptions": [
+                {
+                    "id": "9d0ad3cd-7328-437e-8ba4-bf09bb20f1af",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Alerte météo : tempête Eric le 1er janvier",
+                    "message": "Alerte météo : tempête Eric\n\nDate : vendredi 1er janvier\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de suspendre préventivement les circulations ferroviaires sur les lignes empruntées par la ligne R et de limiter la vitesse des trains afin de garantir la sécurité des voyageurs et des personnels.\n\nAucun train ne circule à partir de 09h00 jusqu’à 21h00 sur l’axe suivant :\n\nEntre Melun et Montereau via Héricy\n\nDans la mesure du possible nous vous recommandons de différer vos déplacements.\n\nDès que les conditions météorologiques le permettront et à l’issue des vérifications de sécurité, les circulations pourront reprendre progressivement.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Eric).",
+                    "shortMessage": "Trafic perturbé",
+                    "lastUpdate": "20261231T204113"
+                }
+            ]
+        },
+        "transilien-ligne-h": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "H",
+                "label": "Transilien H",
+                "slug": "transilien/ligne-h"
+            },
+            "disruptions": [
+                {
+                    "id": "9ef77c4a-4c64-45bc-9a96-3b66c8afbb8d",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Alerte météo - Tempête Eric le 1er janvier",
+                    "message": "Date : vendredi 1er janvier\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de suspendre préventivement les circulations ferroviaires de la ligne H afin de garantir la sécurité des voyageurs et des personnels.\n\nLe vendredi 1er janvier à partir de 12h00 jusqu’à 20h00, aucun train ne circulera entre\n- Creil <> Persan Beaumont\n- et Montsoult <> Luzarches.\n\nUn allègement de l’offre est également prévu sur l’axe Paris <> Persan Beaumont via Valmondois.\n\nDans la mesure du possible nous nous vous recommandons de différer vos déplacements.\n\nDès que les conditions météorologiques le permettront et à l’issue des vérifications de sécurité, les circulations pourront reprendre progressivement.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Eric).",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261231T145906"
+                },
+                {
+                    "id": "d41bb658-0224-4979-aa2d-352c25c153d8",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne H : adaptation de l’offre de transport du 24/12 au 01/01",
+                    "message": "Pendant les vacances scolaires du 24 décembre 2026 au 1er janvier 2027, l’offre de transport est adaptée sur votre ligne H.\nCertains trains ne circulent pas.\n\nPour préparer votre trajet et avant de vous rendre en gare, vérifiez les horaires des trains sur la rubrique \"Recherche itinéraires\" (https://www.transilien.com/)",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261218T164704"
+                }
+            ]
+        },
+        "transilien-ligne-k": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "K",
+                "label": "Transilien K",
+                "slug": "transilien/ligne-k"
+            },
+            "disruptions": [
+                {
+                    "id": "aeca5602-abe5-47ce-a70d-d220a686f583",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne K:du 21/12 au 03/01 fréquence,desserte et horaires modifiés",
+                    "message": "En semaine et week-end de 05h00 à 8h35 et de 19h15 à fin de service\n\nDates : du 21/12 au 03/01\n\nDu lundi 21/12 au dimanche 03/01 uniquement, la fréquence, la desserte les horaires des trains sont modifiés entre 05h00 et 08h35 et entre 19h15 jusqu'à la fin de service. Report sur le RER B à Mitry-Claye.\n\nCertains trains sont origine/terminus Mitry-Claye.\n\nPour les voyageurs souhaitant se rendre à Paris Nord, veuillez vous reporter sur la ligne B du RER en gare de Mitry-Claye.\n\nEn semaine du 21 au 24 décembre et du 28 au 31 décembre\n\nLe 1er train départ de Crépy à 05h06 circulera jusqu'à Paris Nord sans desservir la gare d'Aulnay-sous-Bois. Arrivée à Paris Nord à 06h13.\n\nLe dernier train départ de Paris Nord partira à 20h12 pour arriver à Crépy à 21h03. Il desservira bien la gare d'Aulnay-sous-Bois.\n\nLes horaires du calculateur d'itinéraire tiennent compte des modifications.\n\nMotif : mouvement social local",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261222T193911"
+                }
+            ]
+        },
+        "transilien-ligne-n": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "N",
+                "label": "Transilien N",
+                "slug": "transilien/ligne-n"
+            },
+            "disruptions": [
+                {
+                    "id": "d6c233a4-31a1-4828-b22b-8f899ed34511",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Ligne N : Alerte météo - Tempête Eric perturbation le 1er janvier",
+                    "message": "Période : toute la journée.\n\nDate : vendredi 1er janvier 2027.\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de limiter préventivement les circulations ferroviaires sur la ligne N afin de garantir la sécurité des voyageurs et des personnels.\n\nLes trains circuleront uniquement entre Paris Montparnasse et La Verrière pendant toute la journée.\n\nLes derniers trains à circuler au départ de Paris Montparnasse dans la nuit du 31/12 au 01/01:\n\n- GOPI de 3h40 - arrivée à 4h25 à Plaisir Grignon\n\n- ROPO de 4h15 - arrivée à 5h20 à Rambouillet\n\n- DOPI de 4h45 - arrivée à 6h15 à Dreux\n\nDans la mesure du possible nous nous vous recommandons de différer vos déplacements.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Eric).",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261231T174214"
+                }
+            ]
+        },
+        "localtrain-v": {
+            "line": {
+                "mode": "LocalTrain",
+                "shortName": "V",
+                "label": "Transilien V",
+                "slug": "localtrain-v"
+            },
+            "disruptions": [
+                {
+                    "id": "e8ce8aad-81e3-4567-a308-917695dcfe9a",
+                    "severity": "PERTURBEE",
+                    "cause": "PERTURBATION",
+                    "title": "Alerte météo - Tempête Éric le 1er janvier",
+                    "message": "Date : vendredi 1er janvier\n\nEn prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de suspendre préventivement les circulations ferroviaires sur les lignes empruntées par la Ligne V afin de garantir la sécurité des voyageurs et des personnels.\n\nLe trafic de la Ligne V est interrompu entre 09h00 et 21h00.\n\nDerniers trains à circuler :\n\nTrain MICK départ 08h00 de Versailles-Chantiers\nTrain CIME départ 08h15 de Massy-Palaiseau\n\nReprise du trafic :\n\nTrain MICK départ 21h15 de Versailles-Chantiers\nTrain CIME départ 22h15 de Massy-Palaiseau\n\nDans la mesure du possible nous nous vous recommandons de différer vos déplacements.\n\nDès que les conditions météorologiques le permettront et à l’issue des vérifications de sécurité, les circulations pourront reprendre progressivement.\n\nAvant de vous rendre en gare, vérifiez l’état du trafic et les horaires des trains dans le calculateur d’itinéraire ou dans la rubrique prochains départs.\n\nMotif : Conditions météorologiques (Tempête Eric).",
+                    "shortMessage": "Trafic fortement perturbé",
+                    "lastUpdate": "20261231T150907"
+                }
+            ]
+        },
+        "tramway-ligne-t9": {
+            "line": {
+                "mode": "Tramway",
+                "shortName": "T9",
+                "label": "Tramway T9",
+                "slug": "tramway/ligne-t9"
+            },
+            "disruptions": [
+                {
+                    "id": "28647ebe-c817-4715-9617-8179ab4a8eb2",
+                    "severity": "INFORMATION",
+                    "cause": "PERTURBATION",
+                    "title": "Tram T9 - Conditions climatiques : Trafic interrompu le 01/01 de 14h00 à 20h00",
+                    "message": "Du 01/01 14:00 au 01/01 20:00, en raison de la tempête Eric et par mesure de précaution :\n\nle trafic sera interrompu sur l'ensemble de la ligne la reprise du trafic sera soumise aux conditions météorologiques des bus relais seront mis à disposition mais nous vous invitons à limiter vos déplacementsMerci de votre compréhension.",
+                    "shortMessage": "",
+                    "lastUpdate": "20270101T124513"
+                }
+            ]
+        },
+        "tramway-ligne-t4": {
+            "line": {
+                "mode": "Tramway",
+                "shortName": "T4",
+                "label": "Tramway T4",
+                "slug": "tramway/ligne-t4"
+            },
+            "disruptions": [
+                {
+                    "id": "376e400a-5014-4d25-be62-b99b6f4305fb",
+                    "severity": "INFORMATION",
+                    "cause": "INFORMATION",
+                    "title": "Tramway T4 - Ecrans d'information voyageurs hors service en gare de Bondy.",
+                    "message": "Les écrans d'information voyageurs sont indisponibles en gare de Bondy, sur la ligne T4.\n\nNous vous invitions à consulter l'application Ile-de-France Mobilités pour connaître les horaires de passage de vos tramways.\n\nVeuillez nous excuser pour la gêne occasionnée.",
+                    "shortMessage": "",
+                    "lastUpdate": "20261020T164847"
+                }
+            ]
+        }
+    }
+}
